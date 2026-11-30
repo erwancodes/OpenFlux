@@ -2,6 +2,357 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "5b43472e4ef2",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "description": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "pubDate": "2026-11-30T14:23:06.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "47b335b0ec6b",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "description": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "pubDate": "2026-11-30T14:11:43.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5fa8242d4e5c",
+      "title": "Google to roll out SMS verification to resolve automated account locks",
+      "description": "Google said it is expanding SMS-based verification to resolve automated account suspensions.",
+      "link": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+      "pubDate": "2026-11-30T14:07:49.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6855631a00d3",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "description": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed…",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "pubDate": "2026-11-30T13:47:50.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f246e620bad8",
+      "title": "Search Console : Google s’apprête à afficher les clics issus des AI Overviews et de l’AI Mode",
+      "description": "Selon le média Search Engine Roundtable, qui s'appuie sur une source anonyme, Google s'apprête à ajouter les clics au rapport IA de la Search Console. On fait le point.",
+      "link": "https://www.blogdumoderateur.com/search-console-google-apprete-afficher-clics-ai-overviews-ai-mode/",
+      "pubDate": "2026-11-30T10:31:55.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/Clics-Search-Console-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "2545577c569b",
+      "title": "IA : les 10 générateurs d’images les plus performants en novembre 2026",
+      "description": "Arrivé début novembre, GPT Image 2.6 se hisse sur les trois podiums d’Arena sans déloger son aîné. Avec MAI-Image-2.7, Microsoft s’impose comme le premier rival d’OpenAI.",
+      "link": "https://www.blogdumoderateur.com/ia-10-generateurs-images-performants-novembre/",
+      "pubDate": "2026-11-30T09:37:03.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/text-to-image-294x178.png",
+      "type": "blog"
+    },
+    {
+      "id": "0b23f6578d09",
+      "title": "Trois mois de B2Biz : bilan de lancement",
+      "description": "Trois mois après le lancement de B2Biz, je fais le point sur la visibilité de mes publications, le trafic du site et l’évolution de mon audience. Six graphiques montrent la place de LinkedIn et de X, la portée des posts en anglais et les profils qui composent mon réseau LinkedIn. The post Trois…",
+      "link": "https://oliviersauvage.com/fr/trois-mois-de-b2biz-bilan-de-lancement/",
+      "pubDate": "2026-11-30T08:56:59.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/uploads/2026/11/Visibilite-B2Biz-septembre-novembre-2026.webp",
+      "type": "blog"
+    },
+    {
+      "id": "489aa7cd8e9e",
+      "title": "Signitic offre 35 bannières de signature email pour vos vœux 2027",
+      "description": "Comme chaque année, l'éditeur français détenu par le groupe Positive met à disposition 35 bannières gratuites pour adresser ses vœux 2027 aux clients et partenaires.",
+      "link": "https://www.blogdumoderateur.com/signitic-offre-35-bannieres-signature-email-voeux-2027/",
+      "pubDate": "2026-11-30T08:44:32.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/bannieres-voeux-signitic-294x172.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "1330ad79a49d",
+      "title": "GenAI Days Nantes 2026",
+      "description": "Mardi 17 novembre, nous étions quelques commerciaux, consultants et directrice d'agence à nous rendre à la conférence GenAI Days à Nantes, plus précisément à l'Hôtel de Région des Pays de la Loire (rien que ça !)",
+      "link": "https://blog.ippon.fr/2026/11/30/genai-days-nantes-2026/",
+      "pubDate": "2026-11-30T08:42:55.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/11/cover-poster.png",
+      "type": "blog"
+    },
+    {
+      "id": "21201f03aa76",
+      "title": "5 formations pour piloter la conformité RGPD et la gouvernance des données",
+      "description": "Notre sélection de formations de la semaine est dédiée à la protection des données personnelles, pour savoir encadrer leur usage au sein d'une organisation, mais aussi sécuriser les projets d’IA et devenir délégué à la protection des données.",
+      "link": "https://www.blogdumoderateur.com/selection-formation-rgpd-328/",
+      "pubDate": "2026-11-30T07:00:16.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/selection-formation-rgpd-328-294x164.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "c97f83f717b6",
+      "title": "Ce qu’on a lu, vu, aimé et entendu en novembre 2026 : les recos de la rédaction",
+      "description": "Au programme : un iPhone qui se transforme en Nokia, des réflexes pour éviter les arnaques de fin d'année, des papyrus carbonisés lus par l'IA, un Pokémon GO version chats et 80 chaînes YouTube à découvrir.",
+      "link": "https://www.blogdumoderateur.com/recos-redaction-novembre-2026/",
+      "pubDate": "2026-11-30T06:00:06.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/recos-novembre-2026-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "d562d4f2254f",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "description": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ae1e2b094076",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "pubDate": "2026-11-29T21:54:57.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "112d25bcea38",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "pubDate": "2026-11-29T21:29:31.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "7a2c40201f8e",
+      "title": "Is the newsletter business slowing down?",
+      "description": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "pubDate": "2026-11-29T20:20:12.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "22d93fd2d0fd",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "pubDate": "2026-11-29T19:46:59.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "42341fcdd17a",
+      "title": "Trump-backed crypto token takes another dive",
+      "description": "The WLFI token has fallen more than 90% from its all-time high.",
+      "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "pubDate": "2026-11-29T18:38:49.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "020f048817ce",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "description": "At over $300, the QuietOn are a pricey purchase.",
+      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "pubDate": "2026-11-29T18:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ba1716f52807",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "description": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "pubDate": "2026-11-29T17:35:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a24357b32c5f",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "pubDate": "2026-11-29T17:06:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6b99468b971a",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "pubDate": "2026-11-29T15:36:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "63ce6598060a",
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "description": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+      "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "pubDate": "2026-11-29T15:04:15.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "b6fba0cee4b5",
       "title": "Symfony 8.2 est sorti : la version qui supprime du code",
       "description": "Symfony 8.2.0 est sorti le 28 novembre 2026. Pas de révolution, mais une version qui retire du code : celui que tout le monde finit par écrire à la main. On construit l'application d'inscription d'un meetup, et on croise en chemin 5 nouveautés : la page d'exception, les formulaires par attributs,…",
