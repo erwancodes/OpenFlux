@@ -1,0 +1,452 @@
+{
+  "month": "2026-12",
+  "articles": [
+    {
+      "id": "ba4a427945de",
+      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+      "description": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+      "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+      "pubDate": "2026-12-01T21:34:28.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a6ccc727bec6",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "description": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "pubDate": "2026-12-01T21:31:12.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8608788bddf0",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "description": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "pubDate": "2026-12-01T21:21:29.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0ca25331429c",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "pubDate": "2026-12-01T20:50:04.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "df997dde8089",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "description": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "pubDate": "2026-12-01T20:16:23.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "dadeae11be2c",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "description": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "pubDate": "2026-12-01T20:11:18.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e6d1531b4070",
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "description": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "pubDate": "2026-12-01T19:38:52.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0c3d48869803",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "pubDate": "2026-12-01T18:59:25.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "061f8295499a",
+      "title": "En Vrac de novembre 2026",
+      "description": "Titre des Échos (en accès libre, pour une fois) : Comment l’éclatement de la bulle IA pourrait faire dérailler l’économie mondiale. (D’ailleurs, Les Américains, terrifiés par le risque d’une grande panne liée à l’IA, stockent de quoi survivre) ; Researcher plants 2m canaries into the AI supply…",
+      "link": "https://standblog.org/blog/post/2026/12/01/En-Vrac-de-novembre-2026",
+      "pubDate": "2026-12-01T18:41:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6065a881a063",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "pubDate": "2026-12-01T17:45:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4be39d1effee",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "description": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "pubDate": "2026-12-01T17:15:52.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4944dc4752bc",
+      "title": "Meta’s next social app, IRL, is designed to get people offline",
+      "description": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+      "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+      "pubDate": "2026-12-01T17:15:28.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "892e55211bec",
+      "title": "Search Console : Google affiche enfin les clics issus des AI Overviews et du Mode IA",
+      "description": "Google déploie dans le monde entier les clics et le taux de clic de ses fonctionnalités IA dans la Search Console. Des groupes de requêtes et une part d'impressions IA suivront dans les prochaines semaines.",
+      "link": "https://www.blogdumoderateur.com/search-console-google-affiche-clics-ai-overviews-mode-ia/",
+      "pubDate": "2026-12-01T16:24:08.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/gen-ai-gsc-294x208.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "f2264c48ab9d",
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "description": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+      "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "pubDate": "2026-12-01T16:15:38.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "fbdc02e0bded",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "description": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "pubDate": "2026-12-01T16:01:24.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "24c8c05173f5",
+      "title": "AI Act : ce qui change le 2 décembre 2026 pour le marquage des contenus générés par IA",
+      "description": "Les éditeurs de ChatGPT, de Gemini et des autres outils d'IA générative lancés avant le 2 août 2026 ne bénéficient plus d'aucun délai. Chaque image, vidéo, son ou texte produit avec ces solutions doit désormais porter un filigrane ou des métadonnées. On fait le point.",
+      "link": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/",
+      "pubDate": "2026-12-01T16:00:55.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/ai-act-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "b232a0bc9317",
+      "title": "Disney+ and Hulu officially merge into one streaming app",
+      "description": "Disney+ and Hulu have officially come together in one app.",
+      "link": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+      "pubDate": "2026-12-01T16:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8747bde8ea86",
+      "title": "FrankenPHP worker mode on an old PHP API: the two walls before the switch",
+      "description": "On 23 November, Benjamin Eberlei, founder of Tideways, published ZTS is the future of PHP. His point: PHP built in thread-safe mode (ZTS) should become the default, and the official Docker images have already made the move: since PHP 8.6, they are built in ZTS by default (docker-library/php#1686).…",
+      "link": "https://jolicode.com/blog/frankenphp-worker-mode-on-an-old-php-api-the-two-walls-before-the-switch",
+      "pubDate": "2026-12-01T15:42:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://jolicode.com//media/original/2026/frankenphp/canary.svg",
+      "type": "blog"
+    },
+    {
+      "id": "24d41f4c2fce",
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "description": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "link": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "pubDate": "2026-12-01T15:18:24.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "900205c3a88a",
+      "title": "SymfonyCon 2026 : notre retour sur les conférences",
+      "description": "Les 26 et 27 novembre, la communauté Symfony s’est retrouvée à Varsovie pour la SymfonyCon Warsaw 2026, à l’hôtel Hilton Warsaw City. La ville avait accueilli la toute première SymfonyCon en 2013. Au programme : deux jours de talks sur trois salles en parallèle, devant plusieurs centaines de…",
+      "link": "https://les-tilleuls.coop/blog/symfonycon-warsaw-2026-retour",
+      "pubDate": "2026-12-01T15:11:18.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": "https://les-tilleuls.coop/wp-content/uploads/2026/12/vignette-symfonycon-2026-1024x569.png",
+      "type": "blog"
+    },
+    {
+      "id": "284377c1a768",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "pubDate": "2026-12-01T15:10:22.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "56945c31c5e1",
+      "title": "Threads now lets users propose and vote on new communities, adds recommendations",
+      "description": "Threads' latest update around communities gives users another way to shape their algorithm, rather than relying solely on Meta to determine their interests.",
+      "link": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+      "pubDate": "2026-12-01T15:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "fe31cdcbca9f",
+      "title": "Pure raises $12.5 million to build a modern market for precious metals",
+      "description": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
+      "link": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+      "pubDate": "2026-12-01T14:21:59.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9c2cfa9b806c",
+      "title": "Khosla Ventures files to raise more than $6B across three new funds",
+      "description": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+      "link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+      "pubDate": "2026-12-01T14:20:50.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "80d45f56748b",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "pubDate": "2026-12-01T14:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "41644b4dfcc8",
+      "title": "Google prépare un moteur de recherche qui connaît ses utilisateurs et agit à leur place",
+      "description": "Selon un document interne consulté par Business Insider, Google prévoit de transformer son moteur de recherche en « agent personnel de connaissance » à partir de 2027.",
+      "link": "https://www.blogdumoderateur.com/google-prepare-moteur-recherche-connait-utilisateurs-agit-a-leur-place/",
+      "pubDate": "2026-12-01T09:47:55.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/google-search-2027-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "d7806d4514fe",
+      "title": "Suivi des temps : Gryzzly se connecte désormais aux agendas Google et Outlook",
+      "description": "Les réunions inscrites dans Google Agenda et Outlook remontent désormais dans Gryzzly. Elles se rattachent à un projet au moment de la saisie des temps des équipes.",
+      "link": "https://www.blogdumoderateur.com/suivi-temps-gryzzly-connecte-desormais-agendas-google-outlook/",
+      "pubDate": "2026-12-01T08:09:40.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/Gryzzly-Google-Agenda-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "586364b647ed",
+      "title": "IA et information : les lignes rouges de France Télévisions, du Parisien et de Loopsider",
+      "description": "L'IA a fait une entrée fracassante dans l'écosystème média. France Télévisions, Le Parisien et Loopsider ont détaillé ce qu'ils confient à l'IA et ce qu'ils s'interdisent. Tous refusent de faire passer un contenu synthétique pour du vrai.",
+      "link": "https://www.blogdumoderateur.com/ia-information-lignes-rouges-france-televisions-parisien-loopsider/",
+      "pubDate": "2026-12-01T06:00:04.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/medias-ia-tech-rocks-294x196.jpeg",
+      "type": "blog"
+    }
+  ]
+}
