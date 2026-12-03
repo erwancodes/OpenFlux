@@ -2,6 +2,504 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "98225834297b",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "pubDate": "2026-12-03T02:10:36.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f8fba594668b",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "description": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "pubDate": "2026-12-03T01:44:59.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3275127dbcf9",
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "description": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+      "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "pubDate": "2026-12-02T22:44:41.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ae02c2092a05",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "description": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "pubDate": "2026-12-02T21:42:03.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f8b493c4cfe9",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "description": "Teens can now hail Waymo robotaxis in eight cities total.",
+      "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "pubDate": "2026-12-02T21:41:32.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e250addf7835",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "description": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
+      "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "pubDate": "2026-12-02T20:53:33.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "92c8a776335a",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "description": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "pubDate": "2026-12-02T20:46:53.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8bc9cf647ab5",
+      "title": "Flock to lay off 28% of its staff",
+      "description": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+      "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+      "pubDate": "2026-12-02T19:39:10.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d2fdc11d0eb5",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "pubDate": "2026-12-02T19:29:16.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "92111f50f307",
+      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "description": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
+      "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+      "pubDate": "2026-12-02T19:10:51.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "fd388567af6d",
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "description": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "pubDate": "2026-12-02T19:08:06.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4242c7682be5",
+      "title": "re:Invent 2026 : les annonces de la keynote de Matt Garman, de l'infrastructure aux agents",
+      "description": "Identité, droits, coûts, preuve d’audit : à re:Invent 2026, Matt Garman a centré sa keynote sur la gouvernance des agents IA. De l’infrastructure à Continuum, en passant par DuckDB, Bedrock Gateway, Ergo, IAM for agents, Greenlight et Assurance, voici les annonces, leur statut et notre lecture.",
+      "link": "https://blog.ippon.fr/2026/12/02/re-invent-2026-les-annonces-de-la-keynote-de-matt-garman-de-linfrastructure-aux-agents/",
+      "pubDate": "2026-12-02T19:07:53.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_210ow2210ow2210o.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "edd17ea69c47",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+      "description": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+      "link": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "pubDate": "2026-12-02T18:35:45.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "11c889721f61",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "pubDate": "2026-12-02T17:02:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "449cdf3333e3",
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "description": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+      "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "pubDate": "2026-12-02T17:00:02.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f171c9b3b361",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "description": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "pubDate": "2026-12-02T16:55:23.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f2915a738fbf",
+      "title": "ChatGPT : les Dots, agents IA autonomes d’OpenAI, sont enfin disponibles en France",
+      "description": "OpenAI déploie progressivement ses Dots en France pour les abonnés Plus et Pro. Prospection, veille, supports de présentation... Ils peuvent prendre en charge des tâches qui demandent un suivi dans la durée.",
+      "link": "https://www.blogdumoderateur.com/chatgpt-dots-agents-ia-autonomes-openai-disponibles-france/",
+      "pubDate": "2026-12-02T16:19:28.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/dots-openai-france-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "cc755601990b",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "description": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "pubDate": "2026-12-02T16:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "01fa994207fd",
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "description": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+      "link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "pubDate": "2026-12-02T14:50:26.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b2e297b851d6",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "description": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "pubDate": "2026-12-02T14:35:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d225d7737907",
+      "title": "AI Overviews : les critères utilisés par Google pour choisir les sources",
+      "description": "Google publie une documentation inédite sur son classement et sur le choix des sources dans ses réponses IA. Dans le même temps, le premier lien de ces réponses recule depuis octobre, selon Peec AI.",
+      "link": "https://www.blogdumoderateur.com/ai-overviews-criteres-utilises-google-choisir-sources/",
+      "pubDate": "2026-12-02T14:14:25.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/ranking-hub-hero-google-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "48e73841b742",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "pubDate": "2026-12-02T14:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "dff839a536fd",
+      "title": "XPeng va tester son robot humanoïde en concession",
+      "description": "Que pourra-t-il faire pour les clients ? Présenté le 25 novembre 2026 à Guangzhou, le robot IRON doit faire ses débuts comme assistant dans les concessions de XPeng au premier trimestre 2027. Le constructeur chinois annonce une ligne capable, à pleine capacité, de produire un humanoïde toutes les…",
+      "link": "https://www.robot-magazine.fr/xpeng-va-tester-son-robot-humanoide-en-concession/?utm_source=rss&utm_medium=rss&utm_campaign=xpeng-va-tester-son-robot-humanoide-en-concession",
+      "pubDate": "2026-12-02T13:46:16.000Z",
+      "source": "Robot Magazine",
+      "sourceUrl": "https://www.robot-magazine.fr/feed/",
+      "categories": [
+        "Robotique"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "eb890834b9db",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "description": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "pubDate": "2026-12-02T13:01:50.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2d2fdec3ba74",
+      "title": "Favorites : Google fusionne les Sources préférées et le bouton Suivre de Discover",
+      "description": "Google simplifie la façon de suivre ses médias préférés : Sources préférées et abonnements Discover ne font plus qu'un. Les profils de recherche, eux, peuvent désormais être revendiqués partout dans le monde.",
+      "link": "https://www.blogdumoderateur.com/favorites-google-fusionne-sources-preferees-discover/",
+      "pubDate": "2026-12-02T08:50:42.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/Favorites-Google.mp4",
+      "type": "blog"
+    },
+    {
+      "id": "44e2e4f030b2",
+      "title": "Accessibilité numérique : ce qui va changer avec la version 5 du RGAA",
+      "description": "La DINUM prévoit d'élargir le périmètre du RGAA, d'ajouter 40 critères et de durcir les règles de conformité, avec des conséquences pour les responsables de services numériques comme pour les auditeurs. On fait le point.",
+      "link": "https://www.blogdumoderateur.com/accessibilite-numerique-version-5-rgaa/",
+      "pubDate": "2026-12-02T08:42:24.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/accessibilite-numerique-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "165312274955",
+      "title": "Faire : comment fonctionne la marketplace B2B des boutiques indépendantes",
+      "description": "La marketplace B2B Faire veut simplifier l'approvisionnement des boutiques indépendantes, avec un paiement différé et des retours gratuits sur les premières commandes. Voici comment elle fonctionne côté acheteurs.",
+      "link": "https://www.blogdumoderateur.com/faire-comment-fonctionne-marketplace-b2b-boutiques-independantes/",
+      "pubDate": "2026-12-02T08:05:49.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/Faire-visuel-une-294x196.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "c5ef23e62c96",
+      "title": "« Avant de parler de souveraineté, il faut parler de résilience » : comment la RATP travaille avec l’IA",
+      "description": "Au Tech.Rocks Summit, RATP Smart Systems et la Région Île-de-France ont expliqué comment elles déploient l'IA sous la contrainte de la confiance publique. Pour la filiale de la RATP, la priorité est de ne jamais dépendre d'un seul fournisseur.",
+      "link": "https://www.blogdumoderateur.com/souverainete-resilience-ratp-ia/",
+      "pubDate": "2026-12-02T06:00:25.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/ia-service-public-ratp-294x195.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "b4bbda2e5055",
+      "title": "#387.src - Search: L'art de la pertinence avec Quentin de Quelen",
+      "description": "\"La moyenne d'une search sur Meilisearch c'est 7 millisecondes.\" Le D.E.V. de la semaine est Quentin de Quelen, CEO et cofondateur de Meilisearch. Dans cet épisode, il nous plonge dans les coulisses d'un moteur de recherche open source utilisé par plus de 82 000 entreprises : tokenisation, distance…",
+      "link": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/387-d66fe2d235cc",
+      "pubDate": "2026-12-02T04:00:19.000Z",
+      "source": "IFTTD - If This Then Dev",
+      "sourceUrl": "https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml",
+      "categories": [
+        "Programmation",
+        "IA",
+        "Web"
+      ],
+      "image": "https://static.audiomeans.fr/img/episode/63719b11-5d59-4a7f-9afa-4794a0fdb127.jpg",
+      "type": "podcast",
+      "audioUrl": "https://audio.audiomeans.fr/file/ayaVFqnsuO/491b84f4-819d-4605-9065-d66fe2d235cc.mp3?_=1796130018",
+      "duration": "01:03:19"
+    },
+    {
+      "id": "5d52fa8f9ec6",
+      "title": "J'arrête les formations",
+      "description": "Plus de 800 apprenants, quatre formations, et une équation qui ne tient plus : des ventes en baisse, une plateforme qui coûte presque autant qu'elle rapporte, des contenus qui vieillissent. Je ferme, proprement, et je ne sais pas encore ce qui vient après.",
+      "link": "https://yoandev.co/j-arrete-les-formations",
+      "pubDate": "2026-12-02T00:00:00.000Z",
+      "source": "Erwan Codes",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/j-arrete-les-formations.webp",
+      "type": "blog"
+    },
+    {
+      "id": "cfdb6d22dc43",
+      "title": "☕️ Java à l'ère de l'IA 🤖 - partie 6 : MCP",
+      "description": "More human than human is our motto. ©Eldon Tyrell",
+      "link": "https://philippart-s.github.io/blog/2026-12-02-java-and-ai-part6/",
+      "pubDate": "2026-12-02T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "ba4a427945de",
       "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
       "description": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
