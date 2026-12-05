@@ -2,6 +2,261 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "39c310c23ba3",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "pubDate": "2026-12-05T01:29:08.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8070e13f8298",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "pubDate": "2026-12-05T00:14:47.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f1f109abb3c5",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "pubDate": "2026-12-04T22:22:13.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "805c523ed4bf",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "pubDate": "2026-12-04T22:07:35.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "01d91e532b58",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "pubDate": "2026-12-04T21:02:42.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d02ab1a470b6",
+      "title": "101 façons de déployer Kubernetes : 140 solutions et des stars qui se mettent à jour toutes seules",
+      "description": "Intro Petit point d’étape sur un autre de mes nombreux side projects : “101 ways to deploy Kubernetes”. Fin mars, j’avais 125 solutions… aujourd’hui : 140 ! 101-ways-to-deploy-kubernetes Note : si vous n’avez pas suivi les épisodes précédents : 93 façons de déployer Kubernetes - le Google Sheet…",
+      "link": "https://blog.zwindler.fr/2026/12/04/101-facons-de-deployer-kubernetes-v4/",
+      "pubDate": "2026-12-04T20:58:00.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/tabernetes.webp",
+      "type": "blog"
+    },
+    {
+      "id": "a087b95f2012",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "description": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "pubDate": "2026-12-04T20:51:06.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d62c8719f385",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "pubDate": "2026-12-04T18:52:15.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f590fc3686f6",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "description": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "pubDate": "2026-12-04T14:29:53.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "27729823abe2",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "description": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "pubDate": "2026-12-04T14:14:01.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5be1d72e7c0e",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "pubDate": "2026-12-04T13:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "32fc08f2ce7c",
+      "title": "Keynote Data & IA de re:Invent 2026 : ce que les agents changent pour nos Bases de Données et notre Analytique",
+      "description": "Branching et data groups sur Aurora, Athena powered by DuckDB, AWS Context : ce qu'a annoncé la keynote Data & IA, ce qui est réellement disponible, et notre lecture pour les plateformes data agentiques.",
+      "link": "https://blog.ippon.fr/2026/12/04/keynote-data-ia-de-re-invent-2026-ce-que-les-agents-changent-pour-nos-bases-et-notre-analytique/",
+      "pubDate": "2026-12-04T09:14:19.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_6jfw8n6jfw8n6jfw.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "f7e2efc0d738",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "description": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
+      "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "pubDate": "2026-12-04T08:50:43.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c8339e529467",
+      "title": "Visibilité IA, confiance, coûts d’acquisition : comment préparer sa stratégie marketing pour 2027 ?",
+      "description": "Le 15 décembre, plus de 20 experts partageront leurs méthodes et leurs conseils lors de DÉCODE, une journée de webinars gratuits organisée par Positive, pour aider les équipes marketing à rester visibles, inspirer confiance et mieux mesurer leurs résultats en 2027.",
+      "link": "https://www.blogdumoderateur.com/visibilite-ia-confiance-couts-acquisition-comment-preparer-strategie-marketing-2027/",
+      "pubDate": "2026-12-04T08:05:08.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/decode-preparer-strategie-marketing-2027-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "39554a602d26",
+      "title": "Enchanted Tools en liquidation: à quel besoin de marché répondait Mirokaï ?",
+      "description": "La startup française avait vendu 50 robots et levé environ 60 millions d’euros depuis 2021. Ses machines ont été testées en maison de retraite et à l’aéroport. Face à des robots conçus pour l’accueil, la livraison ou le transport de chariots, quelle tâche pouvait justifier l’achat d’un Mirokaï,…",
+      "link": "https://www.robot-magazine.fr/enchanted-tools-en-liquidation-a-quel-besoin-de-marche-repondait-mirokai/?utm_source=rss&utm_medium=rss&utm_campaign=enchanted-tools-en-liquidation-a-quel-besoin-de-marche-repondait-mirokai",
+      "pubDate": "2026-12-04T06:13:54.000Z",
+      "source": "Robot Magazine",
+      "sourceUrl": "https://www.robot-magazine.fr/feed/",
+      "categories": [
+        "Robotique"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "02963e10d576",
+      "title": "Benjamin Caller (OpenAI) dévoile la stratégie de l’entreprise en France : recrutements, partenaires et ROI",
+      "description": "Le nouveau responsable du développement commercial d'OpenAI en France détaille ses priorités, ses recrutements et les usages déployés chez ses clients.",
+      "link": "https://www.blogdumoderateur.com/benjamin-caller-openai-devoile-strategie-france/",
+      "pubDate": "2026-12-04T06:00:49.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/benjamin-caller-une-294x154.jpg",
+      "type": "blog"
+    },
+    {
       "id": "696c82c2ebc4",
       "title": "#364.exe - Strapi: Du JavaScript partout au content agent, la mutation continue par Julien Wittouck",
       "description": "Pour l'épisode #364 je recevais Pierre Burgy. On en débrief avec Julien. 🎙️ Soutenez le podcast If This Then Dev ! 🎙️ Chaque contribution aide à maintenir et améliorer nos épisodes. Cliquez ici pour nous soutenir sur Tipeee 🙏 Retrouvez toutes les expertises de tous les experts et expertes…",
