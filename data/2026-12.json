@@ -2,6 +2,117 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "c55d24cb6c43",
+      "title": "Au revoir, OCTO !",
+      "description": "Ceci est un billet LinkedIn que j’ai posté vendredi pour annoncer mon départ d’OCTO : OCTO Technology est une boite magnifique, peuplée de gens brillants, unis par une culture d’entreprise hors paire. Et j’ai décidé de la quitter. Je ne vous cache pas que ça n’a pas été une décision facile. Mais…",
+      "link": "https://standblog.org/blog/post/2026/12/06/Au-revoir-OCTO",
+      "pubDate": "2026-12-06T10:16:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": "https://standblog.org/dc-blog/public/2026/.Tristan_depart_OCTO_m.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "30dcb36e482c",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "pubDate": "2026-12-05T20:22:40.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5b5935909a68",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "pubDate": "2026-12-05T18:51:03.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "edb3ee960680",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "description": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "pubDate": "2026-12-05T17:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d713d88d2fef",
+      "title": "Jensen Huang does not recall",
+      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "pubDate": "2026-12-05T16:45:11.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e69008422ad0",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "description": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "pubDate": "2026-12-05T16:15:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4591ed19fd24",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "description": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "pubDate": "2026-12-05T15:18:36.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "39c310c23ba3",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
