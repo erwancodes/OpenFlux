@@ -2,6 +2,277 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "5664a50dc610",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "description": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+      "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "pubDate": "2026-12-07T14:33:53.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2ccbebb93149",
+      "title": "LG’s battery business resumes partial production after cyberattack",
+      "description": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+      "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+      "pubDate": "2026-12-07T14:18:44.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1649b7dd8847",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "pubDate": "2026-12-07T14:09:15.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "93be3c001e0b",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "description": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "pubDate": "2026-12-07T14:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "42799baf7de6",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "description": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "pubDate": "2026-12-07T13:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "966c007d74b6",
+      "title": "Sur LinkedIn, 42 % des publications seraient générées par l’IA",
+      "description": "Le réseau social professionnel devance largement Facebook (25 %) et X (13 %).",
+      "link": "https://www.blogdumoderateur.com/linkedin-42-pourcent-publications-seraient-generees-ia/",
+      "pubDate": "2026-12-07T10:37:14.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/etude-gptzero-publications-generees-ia-294x154.png",
+      "type": "blog"
+    },
+    {
+      "id": "59c9324263a9",
+      "title": "LinkedIn : le gras et la mise en forme du texte arrivent dans l’éditeur",
+      "description": "Le réseau social professionnel annonce plusieurs changements réclamés par ses membres dans l'outil de publication, avec un déploiement prévu dans les prochaines semaines.",
+      "link": "https://www.blogdumoderateur.com/linkedin-gras-mise-en-forme-texte-editeur/",
+      "pubDate": "2026-12-07T10:33:11.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/linkedin-mise-en-forme-editeur-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "6f48365a553e",
+      "title": "Génération de leads B2C : comment activer les prospects au bon moment",
+      "description": "Un formulaire rempli traduit un intérêt, pas une intention d'achat. TimeOne détaille dans un livre blanc cinq piliers pour faire mûrir les leads avant de les activer.",
+      "link": "https://www.blogdumoderateur.com/generation-leads-b2c-comment-activer-prospects-bon-moment/",
+      "pubDate": "2026-12-07T09:05:10.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/timeone-leads-prospects-294x165.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "d7acd86264d9",
+      "title": "5 formations pour créer son site Internet avec WordPress",
+      "description": "Vous souhaitez lancer rapidement votre site ou votre boutique en ligne ? Cette sélection de formations est faite pour vous.",
+      "link": "https://www.blogdumoderateur.com/selection-formation-creation-site-329/",
+      "pubDate": "2026-12-07T07:00:23.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/selection-formation-creation-site-329-294x176.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "0c493bb3dcfe",
+      "title": "Build or buy à l’ère de l’IA : « Le SaaS ne va pas disparaître », selon James Mikrut (Figma)",
+      "description": "Cofondateur de Payload, racheté par Figma, James Mikrut défend une troisième voie entre développer et acheter ses logiciels. Rencontré au Tech.Rocks Summit, il revient sur les pièges du vibe coding et l'avenir du SaaS.",
+      "link": "https://www.blogdumoderateur.com/build-buy-ere-ia-saas-pas-disparaitre-james-mikrut-figma/",
+      "pubDate": "2026-12-07T06:00:08.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/build-buy-mikrut-payload-figma-294x196.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "103a894f0606",
+      "title": "Laya AI, un \"system one decision model\" open source",
+      "description": "Il y a quelque temps, on a beaucoup parlé de Jev, un modèle d’intelligence artificielle qui permet de prendre des décisions, rapidement et à faible coût, au lieu de générer du texte. Je me suis intéressé à ce type de modèle dans le cadre d’un projet que je développe. Bien que le modèle soit peu…",
+      "link": "https://www.jdecool.fr/blog/2026/12/07/laya-ai-un-system-one-decision-model-open-source-comme-alternative-locale-a-jev.html",
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2a85c7e34ed3",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "pubDate": "2026-12-06T21:42:49.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b6ed7718b1b9",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "description": "This was probably inevitable.",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "pubDate": "2026-12-06T21:03:40.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5a04c1dedace",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "pubDate": "2026-12-06T20:29:22.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "74b224db8787",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "pubDate": "2026-12-06T17:05:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "91ae6dc2d53c",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "pubDate": "2026-12-06T16:32:36.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "030f294da795",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "description": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "pubDate": "2026-12-06T16:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "c55d24cb6c43",
       "title": "Au revoir, OCTO !",
       "description": "Ceci est un billet LinkedIn que j’ai posté vendredi pour annoncer mon départ d’OCTO : OCTO Technology est une boite magnifique, peuplée de gens brillants, unis par une culture d’entreprise hors paire. Et j’ai décidé de la quitter. Je ne vous cache pas que ça n’a pas été une décision facile. Mais…",
@@ -14,6 +285,23 @@
         "Web"
       ],
       "image": "https://standblog.org/dc-blog/public/2026/.Tristan_depart_OCTO_m.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "06b7e43d6e07",
+      "title": "Obsidian au centre, des bots autour : mon setup d'agents avec Orca, Claude Code et Tailscale",
+      "description": "Onze bots Claude gravitent autour de mon second cerveau Obsidian : ils le lisent pour comprendre et l'alimentent pour se souvenir. Ils proposent, je décide. Le pro sur le Mac aux heures de bureau, le perso sur un VPS, Tailscale pour relier le tout.",
+      "link": "https://yoandev.co/mon-setup-agents-orca-mac-vps",
+      "pubDate": "2026-12-06T00:00:00.000Z",
+      "source": "Erwan Codes",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/mon-setup-agents-orca-mac-vps.webp",
       "type": "blog"
     },
     {
@@ -140,6 +428,21 @@
         "IA",
         "Programmation",
         "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "519f0816fe96",
+      "title": "Face aux IA",
+      "description": "Votre entreprise propose des contenus ou des services sur le web ou sur mobile. Mais (il y a toujours un « mais »), les indicateurs métiers ne sont pas bons. Les utilisateur·ices ne font pas ce que vous voudriez. Ou pas comme vous le voudriez. Comment savoir ce qui cloche ? Vous avez besoin d’une…",
+      "link": "https://www.24joursdeweb.fr/2026/face-aux-ia-l-art-tres-humain-de-la-friction-utile",
+      "pubDate": "2026-12-04T23:00:00.000Z",
+      "source": "Boris Schapira",
+      "sourceUrl": "https://boris.schapira.dev/feed.xml",
+      "categories": [
+        "Web",
+        "Programmation"
       ],
       "image": null,
       "type": "blog"
@@ -1340,6 +1643,21 @@
         "Programmation",
         "DevOps",
         "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "743a3b916f7c",
+      "title": "Ne pas tout relire ne veut pas dire ne plus rien relire",
+      "description": "La grande question du moment: avec l’IA, faut-il encore faire des revues de code humaines et manuelles? Beaucoup répondront que non. Mais personnellement, je ne serais pas aussi catégorique.",
+      "link": "https://www.jdecool.fr/blog/2026/12/02/ne-pas-tout-relire-ne-veut-pas-dire-ne-plus-rien-relire.html",
+      "pubDate": "2026-12-01T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"

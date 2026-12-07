@@ -210,6 +210,21 @@
       "type": "blog"
     },
     {
+      "id": "a0f573696adf",
+      "title": "La valeur de l'humain",
+      "description": "Dans son dernier édito de newsletter Opquast1, Élie Sloïm dresse un constat désabusé sur ces trois dernières décennies passées à évangéliser sur les bonnes pratiques du web. J’aime beaucoup Opquast. J’ai contribué à ma petite hauteur au référentiel, je me suis certifié (deux fois) et j’utilise les…",
+      "link": "https://boris.schapira.dev/notes/2026-11-la-valeur-de-l-humain/",
+      "pubDate": "2026-11-29T23:00:00.000Z",
+      "source": "Boris Schapira",
+      "sourceUrl": "https://boris.schapira.dev/feed.xml",
+      "categories": [
+        "Web",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "ae1e2b094076",
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
       "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
