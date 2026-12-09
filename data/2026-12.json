@@ -2,6 +2,550 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "8c2df18285f9",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "pubDate": "2026-12-09T17:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "76c33b41e2e9",
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "description": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.",
+      "link": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+      "pubDate": "2026-12-09T16:44:28.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e248c6651fc3",
+      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+      "description": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the…",
+      "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+      "pubDate": "2026-12-09T16:33:45.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "32194aa0a1ed",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "description": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "pubDate": "2026-12-09T16:30:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1d6d97387a99",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "description": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "pubDate": "2026-12-09T15:25:26.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6a18944593d3",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "description": "Google has launched its own breed of cute little AI helpers.",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "pubDate": "2026-12-09T14:30:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2711fa10022c",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "description": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "pubDate": "2026-12-09T14:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f08442c57270",
+      "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+      "description": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways.",
+      "link": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+      "pubDate": "2026-12-09T14:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8350da7ab452",
+      "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+      "description": "Spotify is proposing structural changes that may impact 250 roles next year",
+      "link": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "pubDate": "2026-12-09T12:15:01.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3f211fa93f58",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him…",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "pubDate": "2026-12-09T12:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "67f2da1c8b12",
+      "title": "Geotrek-admin-mobile : la gestion des données Geotrek arrive sur le terrain",
+      "description": "Geotrek-admin-mobile (GTAM) est dispo­nible !",
+      "link": "https://makina-corpus.com/geotrek/geotrek-admin-mobile-la-gestion-des-donnees-geotrek-arrive-sur-le-terrain",
+      "pubDate": "2026-12-09T11:37:38.000Z",
+      "source": "Makina Corpus",
+      "sourceUrl": "https://makina-corpus.com/rss",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ad990fdca031",
+      "title": "Comment se débarrasser des petites tâches de bureau fastidieuses avec TimeTonic ?",
+      "description": "Retrouver une photo dans une messagerie, recopier un compte rendu, vérifier deux versions du même fichier : ces petites tâches occupent les équipes. Avec Matthieu Gameiro, Olivier Sauvage examine comment TimeTonic permet de saisir les informations sur le terrain, même sans réseau, et de tester une…",
+      "link": "https://oliviersauvage.com/fr/automatiser-petites-taches-bureau-timetonic/",
+      "pubDate": "2026-12-09T11:07:09.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f6df2165b601",
+      "title": "Vite+ : une seule CLI pour toute la toolchain web",
+      "description": "Vite+ unifie build, lint, formatage, tests et gestion de Node.js via une seule commande : `vp`. Initialement annoncé payant pour les entreprises, l’outil est finalement publié sous licence MIT. Je l’ai testé sur un projet client, avec Claude Sonnet pour réaliser la migration.",
+      "link": "https://blog.ippon.fr/2026/12/09/vite-une-seule-cli-pour-toute-la-toolchain-web/",
+      "pubDate": "2026-12-09T10:22:32.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/eyecatch.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "3531406e4c34",
+      "title": "Cobots industriels : ce que la nouvelle réglementation européenne de 2027 va changer",
+      "description": "À partir du 20 janvier 2027, le nouveau règlement européen sur les machines (UE) 2023/1230 modifiera le cadre réglementaire applicable aux installations robotisées. Alors que les robots collaboratifs représentent déjà près de 12 % des nouvelles installations robotiques mondiales en 2024, les…",
+      "link": "https://www.robot-magazine.fr/cobots-industriels-ce-que-la-nouvelle-reglementation-europeenne-de-2027-va-changer/?utm_source=rss&utm_medium=rss&utm_campaign=cobots-industriels-ce-que-la-nouvelle-reglementation-europeenne-de-2027-va-changer",
+      "pubDate": "2026-12-09T10:13:06.000Z",
+      "source": "Robot Magazine",
+      "sourceUrl": "https://www.robot-magazine.fr/feed/",
+      "categories": [
+        "Robotique"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "927e36f227a1",
+      "title": "Nano Banana 3, le nouveau modèle de génération d’images de Google, intègre un système de calques",
+      "description": "Déployé dans Gemini, Nano Banana 3 apporte de nouveaux outils de retouche pour les designers. Il peut désormais décomposer une image en calques, isoler un élément ou modifier le texte ou la typographie sans altérer le reste de la création.",
+      "link": "https://www.blogdumoderateur.com/nano-banana-3-nouveau-modele-generation-images-google/",
+      "pubDate": "2026-12-09T10:05:39.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/google-nano-banana-3-sortie-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "d86518e4b975",
+      "title": "Pinterest Predicts : les 21 tendances mode, déco et food à suivre en 2027",
+      "description": "\"En 2027, fini de laisser les algorithmes décider à notre place\" : c'est le constat que dresse Pinterest dans son rapport Pinterest Predicts, qui identifie 21 tendances pour l'année à venir.",
+      "link": "https://www.blogdumoderateur.com/pinterest-predicts-tendances-mode-deco-food-2027/",
+      "pubDate": "2026-12-09T10:04:58.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/Pinterest-Predicts-2027-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "0f4b075e5ce5",
+      "title": "Google dévoile les recherches les plus populaires de 2026 en France",
+      "description": "Actualités, personnalités, films, jeux vidéo, IA : Google dévoile les sujets qui ont connu la plus forte hausse d'intérêt en France en 2026.",
+      "link": "https://www.blogdumoderateur.com/google-recherches-populaires-2026-france/",
+      "pubDate": "2026-12-09T10:00:44.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/google-year-in-search-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "b3ffb9d79534",
+      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+      "description": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
+      "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+      "pubDate": "2026-12-09T10:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a6124cfdac35",
+      "title": "ChatGPT : les dots d’OpenAI ont désormais leur propre adresse email",
+      "description": "OpenAI déploie Dotmail pour les abonnés Pro et Business. Chaque dot peut obtenir son adresse email pour recevoir des tâches, et ses réponses partent parfois sans validation.",
+      "link": "https://www.blogdumoderateur.com/chatgpt-dots-openai-adresse-email/",
+      "pubDate": "2026-12-09T09:47:52.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/dotmail-294x165.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "288f2a3e39a8",
+      "title": "Évoluer sans tout casser : le véritable défi d’une refonte SEO et GEO",
+      "description": "Dans cette tribune, Jean-François Vervaecke, Head of SEO & GEO chez CyberCité, partage sa méthode pour renouveler un site sans perdre la visibilité acquise dans les moteurs de recherche, ni compromettre sa présence dans les réponses des IA génératives.",
+      "link": "https://www.blogdumoderateur.com/evoluer-sans-tout-casser-veritable-defi-refonte-seo-geo/",
+      "pubDate": "2026-12-09T08:39:28.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/Jean-Francois-Vervaecke-CyberCite-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "45c00e51a34a",
+      "title": "PHP bascule progressivement vers ZTS : ce que ça change pour FrankenPHP",
+      "description": "Avec la sortie de PHP 8.6 le 19 novembre 2026, les images Docker officielles adoptent par défaut le mode ZTS (Zend Thread Safety). C’est le mode dont a besoin FrankenPHP, le serveur d’applications que nous avons créé et que nous soutenons chez Les-Tilleuls.coop. Le ZTS est désormais presque aussi…",
+      "link": "https://les-tilleuls.coop/blog/php-8-6-zts-frankenphp",
+      "pubDate": "2026-12-09T08:10:02.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a13dfa4b7258",
+      "title": "WordPress 7.2 est disponible : nouveau thème par défaut et options de style étendues",
+      "description": "Cette mise à jour majeure du CMS concerne surtout l'éditeur de blocs, les échanges entre collaborateurs et la préparation des images, dont le redimensionnement est désormais confié au navigateur.",
+      "link": "https://www.blogdumoderateur.com/wordpress-7-2-disponible-nouveautes/",
+      "pubDate": "2026-12-09T07:47:25.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/WordPress-7-2-294x153.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "e52bdf46cba0",
+      "title": "#388.src - Bilan Devoxx: Du Code aux Agents : Ce que Devoxx nous dit du futur avec Arnaud Héritier",
+      "description": "\"Le langage devient juste quelque chose d'anecdotique, ça ne l'était pas il y a six mois.\" Le D.E.V. de la semaine est Arnaud Héritier, responsable du comité de programme chez Devoxx France. Dans cet épisode, nous dressons le bilan de l'édition 2026 de Devoxx avec sept mois de recul, pour mieux…",
+      "link": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/388-19d409e54a3c",
+      "pubDate": "2026-12-09T04:00:29.000Z",
+      "source": "IFTTD - If This Then Dev",
+      "sourceUrl": "https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml",
+      "categories": [
+        "Programmation",
+        "IA",
+        "Web"
+      ],
+      "image": "https://static.audiomeans.fr/img/episode/c751b4d6-b2f6-4f26-acfa-613e5ea790bb.jpg",
+      "type": "podcast",
+      "audioUrl": "https://audio.audiomeans.fr/file/ayaVFqnsuO/1b1d24ba-a0ee-46b7-8ba2-19d409e54a3c.mp3?_=1796734829",
+      "duration": "01:00:22"
+    },
+    {
+      "id": "b7aa5b4a163e",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "pubDate": "2026-12-08T23:54:44.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "eefcbb09ee96",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "pubDate": "2026-12-08T23:06:51.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6174dbb245d9",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "pubDate": "2026-12-08T22:54:27.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3cf3b2580703",
+      "title": "re:Invent 2026: ce que les annonces AWS changent dans la construction de votre plateforme IA",
+      "description": "re:Invent 2026 a apporté 48 nouveautés autour d'Amazon Bedrock AgentCore. À partir d'une architecture de plateforme d'agents IA multi-comptes, cet article montre ce qui change brique par brique, ce qui est disponible en Europe et la direction que prend AWS.",
+      "link": "https://blog.ippon.fr/2026/12/08/re-invent-2026-ce-que-les-annonces-aws-changent-dans-la-construction-de-votre-plateforme-ia/",
+      "pubDate": "2026-12-08T22:20:34.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_j5bgtrj5bgtrj5bg.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "760ffeb165cf",
+      "title": "Vevo is shutting down in 2027",
+      "description": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "pubDate": "2026-12-08T21:26:35.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f5e1e1caf7da",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "description": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "pubDate": "2026-12-08T21:20:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0f00f1037769",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "description": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "pubDate": "2026-12-08T20:32:13.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "490535f77451",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "description": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "pubDate": "2026-12-08T20:08:46.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "7538cc8cd7e3",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "pubDate": "2026-12-08T19:45:07.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5a794977e42c",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "pubDate": "2026-12-08T18:04:02.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b52ad1d51f59",
+      "title": "Canva lance Cora, une IA « plus rapide, plus abordable et plus intelligente »",
+      "description": "Déployée progressivement, Cora peut gérer une production de A à Z, en passant d'un format à un autre, mais aussi suggérer des pistes créatives. Elle succède à la version 2.0 de l'IA de Canva, jugée trop coûteuse pour être déployée à grande échelle.",
+      "link": "https://www.blogdumoderateur.com/canva-lance-cora/",
+      "pubDate": "2026-12-08T18:00:48.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/cora-inspiration-identite-visuelle-294x167.jpg",
+      "type": "blog"
+    },
+    {
       "id": "846bd283e62f",
       "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
       "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
