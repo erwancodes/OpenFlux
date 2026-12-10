@@ -4447,6 +4447,23 @@
       "type": "blog"
     },
     {
+      "id": "8192e09c7508",
+      "title": "Claude Code sur un projet Symfony : le guide de prise en main pour votre équipe",
+      "description": "Claude Code est l’agent de code d’Anthropic. Depuis l’application de bureau, un IDE ou le terminal, il lit le dépôt, modifie des fichiers, lance des commandes et vérifie son travail en exécutant vos tests. La documentation officielle explique très bien comment l’installer et le configurer. Cet…",
+      "link": "https://les-tilleuls.coop/blog/claude-code-symfony-prise-en-main",
+      "pubDate": "2026-11-10T14:00:44.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "2f47aea5bd85",
       "title": "Interview de Pierrick Besnet, Directeur Général de 4CAD Group",
       "description": "Les industriels doivent aujourd’hui arbitrer entre automatisation, digitalisation et intelligence artificielle. Comment définir les priorités ? Je pense justement qu’il faut éviter de les opposer. Automatisation, digitalisation et intelligence artificielle répondent à des niveaux de maturité et à…",
