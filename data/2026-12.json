@@ -2,6 +2,357 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "7cfc5b5c51c0",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "description": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "pubDate": "2026-12-11T18:35:40.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "275f890031b6",
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "description": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+      "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "pubDate": "2026-12-11T17:45:13.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b827c50a7456",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "pubDate": "2026-12-11T16:10:27.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3ba506ed22e3",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "pubDate": "2026-12-11T16:05:06.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e35f5455754c",
+      "title": "Jensen Huang had another bad day in Congress",
+      "description": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "pubDate": "2026-12-11T15:59:27.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9aff1ad926a3",
+      "title": "Meta branche son agent IA Muse sur HubSpot, Adobe et Zendesk",
+      "description": "Avec ses nouvelles intégrations et ses outils de community management, Muse vise les petites entreprises. Meta va également tester une formule payante dans ses abonnements Meta One.",
+      "link": "https://www.blogdumoderateur.com/meta-branche-agent-ia-muse-hubspot-adobe-zendesk/",
+      "pubDate": "2026-12-11T09:28:36.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/MEta-Muse-integrations-decembre-2026-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "dd41bf783452",
+      "title": "Règlement Machines 2027 : comment auditer un cobot importé de Chine avant son expédition",
+      "description": "Un rapport d’essai désigne un autre fabricant. La référence du contrôleur diffère de celle du matériel commandé. Ces écarts se règlent plus facilement avant le départ du lot qu’au moment de la mise en service. À l’approche du 20 janvier 2027, voici les points à vérifier auprès du fournisseur. Un…",
+      "link": "https://www.robot-magazine.fr/reglement-machines-2027-comment-auditer-un-cobot-importe-de-chine-avant-son-expedition/?utm_source=rss&utm_medium=rss&utm_campaign=reglement-machines-2027-comment-auditer-un-cobot-importe-de-chine-avant-son-expedition",
+      "pubDate": "2026-12-11T08:29:06.000Z",
+      "source": "Robot Magazine",
+      "sourceUrl": "https://www.robot-magazine.fr/feed/",
+      "categories": [
+        "Robotique"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "674c58243f64",
+      "title": "IA : comment sortir du contenu générique pour votre entreprise ?",
+      "description": "L'IA fait gagner du temps aux entreprises, mais leurs contenus finissent souvent par se ressembler. Nicolas Miribel, cofondateur d'Auguste, explique comment garder son identité.",
+      "link": "https://www.blogdumoderateur.com/ia-comment-sortir-contenu-generique-entreprise/",
+      "pubDate": "2026-12-11T08:18:40.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/adn-bistrot-lucas-auguste-294x170.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "614cdcfa2c6d",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "pubDate": "2026-12-11T07:41:20.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c27aaa17c1a9",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "description": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "pubDate": "2026-12-11T06:13:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ca8c0eb7b6a5",
+      "title": "Bulle, le pari français d’un réseau social sans haine, sans IA et sans désinformation",
+      "description": "Lancé en janvier 2026, le réseau social français Bulle laisse chaque membre choisir son algorithme. Son fondateur, Clément Étoré, détaille le fonctionnement de la plateforme, sa modération et ses ambitions.",
+      "link": "https://www.blogdumoderateur.com/bulle-pari-francais-reseau-social-sans-haine-sans-ia-sans-desinformation/",
+      "pubDate": "2026-12-11T06:00:46.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/bulle-une-294x196.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "011107cbb7b9",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "description": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "pubDate": "2026-12-11T00:55:42.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "fcb0c123efb0",
+      "title": "Agents IA : les équipes de dev ont adopté l'outil, pas encore le métier",
+      "description": "La moitié des équipes de dev voient la relecture ralentir depuis l'arrivée de l'IA. Un test gratuit de maturité IA et une étude publique, mise à jour au fil des réponses, confirment ce que je voyais sur le terrain.",
+      "link": "https://yoandev.co/equipes-dev-agents-ia-etude",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "source": "Erwan Codes",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/equipes-dev-agents-ia-etude.webp",
+      "type": "blog"
+    },
+    {
+      "id": "5ce60466e683",
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "description": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+      "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "pubDate": "2026-12-10T23:08:36.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bea33eb4f562",
+      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+      "description": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+      "pubDate": "2026-12-10T22:56:36.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "759628e0666a",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "description": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "pubDate": "2026-12-10T22:26:15.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f56dcb0d4c97",
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "description": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "pubDate": "2026-12-10T21:58:08.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f556b4ec62ae",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "description": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "pubDate": "2026-12-10T21:20:03.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "017c58d8b6d8",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "description": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "pubDate": "2026-12-10T21:14:59.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "dbf968afd9cc",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "description": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "pubDate": "2026-12-10T21:09:57.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "854f72304e06",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "description": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+      "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "pubDate": "2026-12-10T21:09:39.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "41fa9b1c0ed5",
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "description": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+      "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "pubDate": "2026-12-10T19:18:10.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "11ef95ff670b",
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "description": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
