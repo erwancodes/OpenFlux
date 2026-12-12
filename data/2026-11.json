@@ -482,6 +482,22 @@
       "type": "blog"
     },
     {
+      "id": "d754af75c97b",
+      "title": "Le problème à un million de dollars",
+      "description": "Mais aussi : votre pare-feu bloque peut-être l’agent de Google, Nvidia reprend Jensen Huang et Anthropic passe son API en Rust",
+      "link": "https://codecodecoders.substack.com/p/le-probleme-a-un-million-de-dollars",
+      "pubDate": "2026-11-27T17:34:20.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!hn69!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd475c746-1cf5-4be3-91ba-bf29035c4b24_1456x816.png",
+      "type": "blog"
+    },
+    {
       "id": "d582b8850863",
       "title": "KUKA et Actemium déploient des robots mobiles autonomes en France",
       "description": "Robots mobiles autonomes : KUKA et Actemium accélèrent leur déploiement en France KUKA Robotics France et Actemium Clermont Engineering & Robotics officialisent un partenariat qui couvre déjà plus de 60 robots mobiles autonomes déployés ou en cours de déploiement en France. Deux projets illustrent…",
@@ -1428,6 +1444,20 @@
       "type": "blog"
     },
     {
+      "id": "f7a73e0b9b25",
+      "title": "The $950 Billion Man: When a CEO Becomes Too Big to Fire",
+      "description": "Jensen Huang’s return to Nvidia has triggered an extraordinary market rally.",
+      "link": "https://upskiller.substack.com/p/the-950-billion-man-when-a-ceo-becomes",
+      "pubDate": "2026-11-24T20:25:24.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Pqjj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b9f37a0-8301-4f98-a53f-18973046e917_836x580.png",
+      "type": "blog"
+    },
+    {
       "id": "b68502d162ee",
       "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
       "description": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
@@ -2209,6 +2239,20 @@
       "type": "blog"
     },
     {
+      "id": "7b0886836a4c",
+      "title": "CrowdStrike Wants Zscaler. But the Real Story Is the Coming Consolidation of Cybersecurity.",
+      "description": "Two of the industry’s biggest names are reportedly discussing a merger. So what ?",
+      "link": "https://upskiller.substack.com/p/crowdstrike-wants-zscaler-but-the",
+      "pubDate": "2026-11-22T01:20:50.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!q_q8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f5a6eee-6b7c-474e-8b5a-25d93b114a0d_1170x301.jpeg",
+      "type": "blog"
+    },
+    {
       "id": "7289e21f33e2",
       "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
       "description": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
@@ -2302,6 +2346,20 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "83f780f337dd",
+      "title": "Anthropic’s $93.5 Billion IPO: Wall Street Just Bought Into an AI Company It May Never Control",
+      "description": "This IPO is an experiment in whether public shareholders will finance extraordinary AI infrastructure commitments while accepting unusually limited influence over the company spending their money.",
+      "link": "https://upskiller.substack.com/p/anthropics-935-billion-ipo-wall-street",
+      "pubDate": "2026-11-21T12:57:56.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!of3u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F022099f0-1621-4fcc-a055-25a70f3e4f40_1170x623.jpeg",
       "type": "blog"
     },
     {
@@ -2463,6 +2521,22 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f4adaaf4d3b0",
+      "title": "5 000 humains, 0 IA pour GTA VI",
+      "description": "Mais aussi : l’action Anthropic fixée à 83 dollars, GPT-6.2 coûte 20 % de moins dans l’API, et une IA lit les correctifs pour attaquer",
+      "link": "https://codecodecoders.substack.com/p/5-000-humains-0-ia-pour-gta-vi",
+      "pubDate": "2026-11-20T13:30:09.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!NYAU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7bf85618-12b1-4bda-ab50-0a510bb12f63_2912x1632.png",
       "type": "blog"
     },
     {
@@ -2847,6 +2921,20 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "10e6ef75b7c9",
+      "title": "Fractile is worth $7 Billion without shipping a chip. The real story is what Nvidia can’t easily fix.",
+      "description": "The AI industry has spent hundreds of billions buying more computing power. A little-known British startup is betting that the real bottleneck is somewhere else entirely.",
+      "link": "https://upskiller.substack.com/p/fractile-is-worth-7-billion-without",
+      "pubDate": "2026-11-19T17:10:35.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!-HVv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7c38415-c196-4bfa-acd7-2a7d89c156e5_542x144.png",
       "type": "blog"
     },
     {
@@ -3360,6 +3448,20 @@
       "type": "blog"
     },
     {
+      "id": "3dcca5c7a482",
+      "title": "The Next $1 Trillion Battle in tech isn’t about AI Models. It’s about Who controls your purchases.",
+      "description": "What happens when AI starts shopping for you, and the companies controlling its recommendations have their own interests?",
+      "link": "https://upskiller.substack.com/p/the-next-1-trillion-battle-in-tech",
+      "pubDate": "2026-11-18T17:22:33.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!f1xj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6bdcc12c-1922-4eb6-ba4a-79c198082449_1998x1274.png",
+      "type": "blog"
+    },
+    {
       "id": "d83fee4011ac",
       "title": "Sam Altman warns against a future where AI, not humans, calls the shots",
       "description": "Sam Altman and Greg Brockman pushed back against Silicon Valley's growing debate over an AI takeover, while acknowledging the challenges of keeping advanced models under human control.",
@@ -3603,6 +3705,20 @@
       "duration": "2733"
     },
     {
+      "id": "391f8eec7e72",
+      "title": "Wall Street Wants to Tokenize Your Shares. Corporate America Just Said No.",
+      "description": "The owner of the New York Stock Exchange is preparing a blockchain-based stock market.",
+      "link": "https://upskiller.substack.com/p/wall-street-wants-to-tokenize-your",
+      "pubDate": "2026-11-17T17:39:30.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!tnEE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6568b678-47a6-4fa7-be9e-cd1ce7e31565_1608x930.png",
+      "type": "blog"
+    },
+    {
       "id": "2a3a4ec1ea73",
       "title": "Outils de gestion sur mesure pour TPE et PME — plus vite et plus simplement avec le no-code",
       "description": "Comment créer des outils de gestion sur mesure avec le no-code ? Thomas Vedel et Matthieu Gameiro racontent le projet TimeTonic d’IP Conseils : des tâches simplifiées, une application qui évolue avec les utilisateurs et un temps de traitement par dossier divisé par quatre. Un retour d’expérience…",
@@ -3722,6 +3838,22 @@
         "IA"
       ],
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png",
+      "type": "blog"
+    },
+    {
+      "id": "cc4a8842410a",
+      "title": "Votre agent n’ignorera plus vos règles",
+      "description": "Je vous montre comment l’empêcher de contourner vos règles.",
+      "link": "https://codecodecoders.substack.com/p/votre-agent-nignorera-plus-vos-regles",
+      "pubDate": "2026-11-17T06:01:58.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!qGvI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7bf9454-a3af-4fa2-92a7-924c6b6c46b3_1456x816.png",
       "type": "blog"
     },
     {
@@ -3849,6 +3981,20 @@
         "Web"
       ],
       "image": "https://f.hellowork.com/blogdumoderateur/2026/11/VCARDS-LETSIGNIT-294x172.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "c48b20cb5584",
+      "title": "Cisco Missed the Cloud. Now It’s Selling the Roads the AI Economy Can’t Run Without.",
+      "description": "Cisco expects $9 billion in AI infrastructure revenue from hyperscalers in fiscal 2027. The remarkable part isn’t the number. It’s the seven-year-old strategic bet that made it possible.",
+      "link": "https://upskiller.substack.com/p/cisco-missed-the-cloud-now-its-selling",
+      "pubDate": "2026-11-16T12:05:42.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!ag65!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb1bae74-a3eb-4710-a14a-ea22da8fda04_886x470.png",
       "type": "blog"
     },
     {
@@ -4026,6 +4172,20 @@
       "type": "blog"
     },
     {
+      "id": "687d8d561b76",
+      "title": "Sequoia Is Leaving London. Silicon Valley Just Delivered Its Verdict on Europe.",
+      "description": "Sequoia came to Europe looking for the next big thing. Six years later, it decided the talent was worth investing in, but the continent wasn’t worth staying for.",
+      "link": "https://upskiller.substack.com/p/sequoia-is-leaving-london-silicon",
+      "pubDate": "2026-11-15T22:15:04.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Y-Fs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F431e60d4-8484-4667-88bf-838e5f87742a_978x617.jpeg",
+      "type": "blog"
+    },
+    {
       "id": "ac5cbdee7206",
       "title": "AI models hate Python and love PHP: we asked 12 of them 1,200 times",
       "description": "1,200 hot takes, 14 “random” languages, zero opinions about C#, and one model that argued both sides of Go’s error handling. We asked 12 AI models for their most controversial opinion about programming languages, 1,200 times in total. We wanted to check one thing. When you give a model permission…",
@@ -4088,6 +4248,20 @@
       "type": "blog"
     },
     {
+      "id": "1615340cb368",
+      "title": "Jensen Huang is gone. Nvidia is Discovering what it really lost.",
+      "description": "Investors are threatening to stop investing. Employees want their founder back. Musk says critical deals could disappear. Nvidia’s board may have removed its CEO, but it has exposed a bigger problem.",
+      "link": "https://upskiller.substack.com/p/jensen-huang-is-gone-nvidia-is-discovering",
+      "pubDate": "2026-11-14T16:36:00.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!d1AU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ae9ec4c-5e31-4531-9074-7b9ea370b552_1926x1342.png",
+      "type": "blog"
+    },
+    {
       "id": "d9a0cd1caf22",
       "title": "PHP, Brotli et autres raisons de devenir ébéniste",
       "description": "Deux failles critiques dans PHP, une vulnérabilité dans Brotli et quelques envies de reconversion. Retour sur un mois d'octobre mouvementé.",
@@ -4100,6 +4274,20 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "afc6ec9eb69f",
+      "title": "Microsoft went down. The real problem is that everyone else went down With It.",
+      "description": "The cloud promised to make businesses more resilient. Microsoft's latest outage raises an uncomfortable question: have we simply made the entire economy dependent on the same points of failure?",
+      "link": "https://upskiller.substack.com/p/microsoft-went-down-the-real-problem",
+      "pubDate": "2026-11-14T12:39:28.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!_G0-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffebf4de6-c812-4c43-8131-cfde060eff4d_2400x1662.png",
       "type": "blog"
     },
     {
@@ -4148,6 +4336,20 @@
       "type": "blog"
     },
     {
+      "id": "0a766b8eeb41",
+      "title": "Anthropic’s $1.4 Trillion IPO: The Most Fascinating Part Isn’t the Valuation. It’s Who Gets Paid.",
+      "description": "Anthropic could be worth $1.4 trillion. But what if the biggest winners of the AI revolution aren't the companies building the models, but the ones selling them the infrastructure?",
+      "link": "https://upskiller.substack.com/p/anthropics-14-trillion-ipo-the-most",
+      "pubDate": "2026-11-13T16:18:29.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!XRhA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7968f910-1505-4401-82f9-2ee13e467bc0_1542x1042.png",
+      "type": "blog"
+    },
+    {
       "id": "5540bde74641",
       "title": "Être fail-safe, c'est avant tout une question produit",
       "description": "La résilience n'est pas qu'une affaire de retry et de DLQ : sans décision produit, ces mécanismes provoquent doublons, fausses alertes et incohérences. Une méthode pour cadrer les failure paths dès les ateliers produit.",
@@ -4178,6 +4380,22 @@
         "Web"
       ],
       "image": "https://f.hellowork.com/blogdumoderateur/2026/11/gemini-4-hydrogen-294x157.png",
+      "type": "blog"
+    },
+    {
+      "id": "fbb52ad2818f",
+      "title": "30 heures au lieu de 11 jours",
+      "description": "Mais aussi : Jensen Huang quitte Nvidia, Claude s’invite dans Google Meet et Meta sort un modèle à 0,10 dollar",
+      "link": "https://codecodecoders.substack.com/p/30-heures-au-lieu-de-11-jours",
+      "pubDate": "2026-11-13T09:47:22.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!fdlD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2677488-e8bb-4550-ba75-82acad07019b_1456x816.png",
       "type": "blog"
     },
     {
@@ -4243,6 +4461,34 @@
         "Programmation"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "428019f12eea",
+      "title": "Trump Wants Tim Cook to Run Nvidia. But is Apple’s greatest operator the right man for the Job?",
+      "description": "Jensen Huang is out. Donald Trump has already suggested his replacement: Tim Cook. But behind this unexpected recommendation lies a fascinating question about leadership and innovation.",
+      "link": "https://upskiller.substack.com/p/trump-wants-tim-cook-to-run-nvidia",
+      "pubDate": "2026-11-12T21:14:22.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!3gib!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3668a5d-b38c-4d9d-9b40-7a5e06e088c1_1860x1582.png",
+      "type": "blog"
+    },
+    {
+      "id": "526faf545051",
+      "title": "Pattern to Revenue: Stop Scaling Activity. Scale What Actually Works. ",
+      "description": "The future of Go-to-Market isn’t about prospecting more. It’s about identifying the precise patterns that actually generate revenue. Understand what works, reproduce it, and scale it.",
+      "link": "https://upskiller.substack.com/p/pattern-to-revenue-stop-scaling-activity",
+      "pubDate": "2026-11-12T20:22:19.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Su1w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7946958-06c4-4491-b9bb-51920ce855d3_572x308.png",
       "type": "blog"
     },
     {
@@ -4384,6 +4630,20 @@
       "type": "blog"
     },
     {
+      "id": "f2983d101f2f",
+      "title": "Le Pattern-to-Revenue : arrêtons de scaler l’activité, scalons simplement ce qui marche",
+      "description": "Le futur du Go-to-Market ne consiste pas à prospecter davantage, mais à identifier les patterns précis qui génèrent réellement du revenu. Comprendre, reproduire et scaler ce qui fonctionne.",
+      "link": "https://upskiller.substack.com/p/le-pattern-to-revenue-arretons-de",
+      "pubDate": "2026-11-11T15:06:42.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Y81u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf2041f1-90bc-4a81-b522-26ad2a7a3a91_2396x1306.png",
+      "type": "blog"
+    },
+    {
       "id": "c8028599b837",
       "title": "JetBrains IDEs Transformed for the Agentic Era of Development – With Air",
       "description": "As agents write more code, individual productivity goes up, but the bottleneck moves to review. 49% of developers now spend four or more hours a week reviewing AI output and correcting prompts (Atlassian State of Developer Experience Report 2026). We believe this means you need to understand what…",
@@ -4490,6 +4750,22 @@
         "Cybersécurité"
       ],
       "image": "https://domopi.eu/content/images/2026/10/Notification-bleue-dans-un-espace-tech.webp",
+      "type": "blog"
+    },
+    {
+      "id": "5d154170e90a",
+      "title": "Ce réglage n’est pas dans la doc de Claude Code. Il devrait.",
+      "description": "Votre quota fond sans que vous le sachiez. Voici comment reprendre la main en 15 minutes.",
+      "link": "https://codecodecoders.substack.com/p/15-minutes-pour-economiser-des-tokens",
+      "pubDate": "2026-11-10T06:16:15.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!tHff!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb5946b9-aa13-48cd-91c0-ad08fbbf7449_1456x816.png",
       "type": "blog"
     },
     {
@@ -4604,6 +4880,22 @@
         "Cybersécurité"
       ],
       "image": "https://media-bernat-ch.b-cdn.net/images/bunny-dns-map.05f55a00ae040e.svg",
+      "type": "blog"
+    },
+    {
+      "id": "dddbd45ce516",
+      "title": "Le coût de l'IA rattrape Anthropic, Apple et Canva",
+      "description": "Mais aussi : Google menace de couper sa recherche aux écoles, ChatGPT et Codex vont partager un seul quota et Meta rachète Conductor",
+      "link": "https://codecodecoders.substack.com/p/le-cout-de-lia-rattrape-anthropic",
+      "pubDate": "2026-11-06T09:27:36.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!KC_3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a4d9c6b-6e8e-4fee-9697-0ef27b68ff6e_1456x816.png",
       "type": "blog"
     },
     {
@@ -5212,6 +5504,22 @@
       "type": "blog"
     },
     {
+      "id": "faa5b8b95d15",
+      "title": "Claude Design : créer une interface SaaS pro sans designer",
+      "description": "Pourquoi le premier rendu ressemble souvent à tous les autres et comment je lui donne un vrai design system.",
+      "link": "https://codecodecoders.substack.com/p/claude-design-creer-une-interface",
+      "pubDate": "2026-11-03T06:31:07.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!yUD0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38deaa80-47c8-4077-a6c1-7a36dddb5df3_2912x1632.png",
+      "type": "blog"
+    },
+    {
       "id": "cd47e10108d5",
       "title": "Les infrastructures numériques peuvent-elles suivre l’essor de l’IA ?",
       "description": "Maher El Fekih, président de Colt Technology Services France, explique à BDM pourquoi la connectivité limite désormais l’IA, au même titre que l’énergie et les GPU.",
@@ -5722,6 +6030,22 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "44b52f0949d5",
+      "title": "Veille : Claude Code, moteur de la croissance d’Anthropic",
+      "description": "Google lance Gemini 4 Carbon, 40 % des pull requests GitHub démarrent avec un agent et l’abonnement Max 20x de Claude devient Ultra",
+      "link": "https://codecodecoders.substack.com/p/veille-claude-code-moteur-de-la-croissance",
+      "pubDate": "2026-11-01T16:21:50.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!EEYM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F618e2806-bf2a-4680-9a68-1197f77d6950_2912x1632.png",
       "type": "blog"
     },
     {

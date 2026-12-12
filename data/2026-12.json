@@ -2,6 +2,118 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "d8100d9f3731",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "description": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "pubDate": "2026-12-12T18:06:17.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "fc7346e1d133",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "pubDate": "2026-12-12T18:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "213784622328",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "description": "OpenAI reportedly missed most of its revenue targets in November.",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "pubDate": "2026-12-12T17:27:55.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bc7ca37d7f7b",
+      "title": "The best apps for tracking your reading and discovering new books",
+      "description": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "pubDate": "2026-12-12T16:35:55.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d08685de1b0d",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "description": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+      "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "pubDate": "2026-12-12T16:12:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6913132630c2",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "description": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "pubDate": "2026-12-12T00:11:21.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a2eb26cd40fb",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "pubDate": "2026-12-11T20:57:05.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "7cfc5b5c51c0",
       "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
       "description": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
@@ -79,6 +191,22 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "85c18a980aa5",
+      "title": "76 secondes.",
+      "description": "Un agent de test a visé le vrai serveur de Hex. Mais aussi : Claude interdit en cryptanalyse, Nano Banana 3 et Exa à 7 milliards de dollars",
+      "link": "https://codecodecoders.substack.com/p/76-secondes",
+      "pubDate": "2026-12-11T14:52:53.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!tRWe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61e73a7b-a4d6-4b02-a0f0-37a9f73e1c61_2912x1632.png",
       "type": "blog"
     },
     {
@@ -2422,6 +2550,22 @@
         "DevOps"
       ],
       "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_6jfw8n6jfw8n6jfw.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "441cd5bc1053",
+      "title": "IMPORTANT.",
+      "description": "Et 4 autres réflexes Claude Code qui freinent Opus 5.5 + le prompt pour tout repenser",
+      "link": "https://codecodecoders.substack.com/p/important",
+      "pubDate": "2026-12-04T09:11:50.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!rIu1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80c2fe6c-fc1a-47ae-a0b8-ffd08b2b1dc0_2912x1632.png",
       "type": "blog"
     },
     {

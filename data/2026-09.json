@@ -1022,6 +1022,22 @@
       "type": "blog"
     },
     {
+      "id": "00004becee99",
+      "title": "Cette skill méconnue a rendu mon fichier CLAUDE.md enfin efficace",
+      "description": "Et j’ai également économisé des milliers de tokens par sessions.",
+      "link": "https://codecodecoders.substack.com/p/cette-skill-meconnue-a-rendu-mon",
+      "pubDate": "2026-09-29T05:30:18.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!F2nI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa586c53c-9c77-402e-9024-53d13956b7f2_1024x608.jpeg",
+      "type": "blog"
+    },
+    {
       "id": "d22fa48862e8",
       "title": "Anthropic’s prospectus details losses, growth, and, yes, a warning that its AI could end humanity",
       "description": "In its prospectus, Anthropic just told investors it's losing tens of billions of dollars a year, but also growing like crazy, and — oh yeah — its own AI might pose an existential risk to humanity.",
@@ -1588,6 +1604,22 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9eb4c3ec4cf3",
+      "title": "Opus 5.5 est la première IA capable d'optimiser sans casser votre travail",
+      "description": "Même si ça n’empêche pas Anthropic de perdre face au Pentagone. Pendant ce temps, Microsoft réinvente Copilot et shadcn lance un linter pour votre design system",
+      "link": "https://codecodecoders.substack.com/p/opus-55-est-la-premiere-ia-capable",
+      "pubDate": "2026-09-27T10:29:06.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!-hOY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6c62f47-b5fa-49ad-b304-d0f8aed694d0_1200x630.jpeg",
       "type": "blog"
     },
     {
@@ -4215,6 +4247,22 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0b1e017714a4",
+      "title": "Cette IA ne génère aucun texte, et c'est une excellente nouvelle",
+      "description": "Pendant que Shopify abandonne React Native pour le natif, que Zuckerberg et Huang font les sourdes oreilles et que Claude s’améliore.",
+      "link": "https://codecodecoders.substack.com/p/cette-ia-ne-genere-aucun-texte-et",
+      "pubDate": "2026-09-20T18:51:25.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!NGUB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F82051bda-8631-4043-ba16-0bdb6b2923e7_2173x864.png",
       "type": "blog"
     },
     {

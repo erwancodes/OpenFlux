@@ -1777,6 +1777,22 @@
       "type": "blog"
     },
     {
+      "id": "2deb397c7c6f",
+      "title": "Quoi de neuf les devs? #174 - Veille tech et l'interview de François de Programmez.com",
+      "description": "Votre dose d'infos tech infusé par un dev pour les devs avec l'interview de François de Programmez.com. On parlera aussi de ✅ Git, ✅ Zed, ✅ Ember, ✅ IA, ✅ Github, ✅ …",
+      "link": "https://happytodev.substack.com/p/quoi-de-neuf-les-devs-174-veille",
+      "pubDate": "2026-04-27T16:00:44.000Z",
+      "source": "Quoi de neuf les devs ?",
+      "sourceUrl": "https://happytodev.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!lwWj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b2e37bb-3de9-452a-b91b-bfdfc263ab9f_1920x1252.webp",
+      "type": "blog"
+    },
+    {
       "id": "74b3c5e18682",
       "title": "Data center demand drives 66% surge in natural gas power plant costs",
       "description": "Natural gas power plant costs have nearly doubled in two years and take 23% longer to build as data center electricity demand skyrockets.",
@@ -9440,6 +9456,22 @@
       "type": "blog"
     },
     {
+      "id": "2588b27df008",
+      "title": "Quoi de neuf les devs? #173 - Veille tech et l'interview d'Émilien de Retyc",
+      "description": "Votre dose d'infos tech infusé par un dev pour les devs avec l'interview d'Émilien de Retyc. On parlera aussi de ✅ Startups au Japon, ✅ IA Locale, ✅ Veille techno, ✅ Docker, ✅ Oracle, ✅ Scala...",
+      "link": "https://happytodev.substack.com/p/quoi-de-neuf-les-devs-173-veille",
+      "pubDate": "2026-04-07T01:07:05.000Z",
+      "source": "Quoi de neuf les devs ?",
+      "sourceUrl": "https://happytodev.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!O-al!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0758eec-421f-4897-a241-e44f3df26eea_1920x1251.webp",
+      "type": "blog"
+    },
+    {
       "id": "cb2ce73837b5",
       "title": "OpenAI alums have been quietly investing from a new, potentially $100M fund ",
       "description": "Zero Shot, a new venture capital fund with deep ties to OpenAI, is aiming to raise $100 million for its first fund. It has already written some checks.",
@@ -11087,6 +11119,22 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "591ce65f00df",
+      "title": "Quoi de neuf les devs? #172 - Veille tech et l'interview de Matthieu de Human Coders",
+      "description": "Un concentré d'infos pour les devs par un dev avec l'interview de Matthieu de Human Coders. On parlera aussi de ✅ CORS, ✅ git, ✅ retyc, ✅ leak claude code, ✅ supply chain, ...",
+      "link": "https://happytodev.substack.com/p/quoi-de-neuf-les-devs-172-veille",
+      "pubDate": "2026-04-01T11:42:37.000Z",
+      "source": "Quoi de neuf les devs ?",
+      "sourceUrl": "https://happytodev.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!bpe-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04dc06ce-8550-44c7-966b-c0a9c3f9f215_1920x1252.webp",
       "type": "blog"
     },
     {
