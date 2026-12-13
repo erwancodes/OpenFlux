@@ -9991,6 +9991,22 @@
       "type": "blog"
     },
     {
+      "id": "ddf68461161b",
+      "title": "Bidouiller le compilateur Go pour convertir efficacement les IPv4 en IPv6",
+      "description": "expose une méthode qui renvoie l'adresse IPv4 contenue dans une (). À partir de ou de , elle renvoie . Il n'existe pas de méthode ou pour l'opération inverse. Une telle méthode est triviale à écrire, mais les mainteneurs de Go l'ont au motif que les utilisateurs devraient écrire et laisser le…",
+      "link": "https://vincent.bernat.ch/fr/blog/2026-go-netip-addrto6#source=RSS",
+      "pubDate": "2026-10-04T13:27:25.000Z",
+      "source": "Vincent Bernat",
+      "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",
+      "categories": [
+        "DevOps",
+        "Programmation",
+        "Cybersécurité"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "d3e5e8c1a81a",
       "title": "Federal judge calls Flock ‘indiscriminate mass surveillance’",
       "description": "A federal judge ruled that a sheriff’s deputy violated a woman’s Fourth Amendment rights when using Flock to search for her license plate without a warrant.",
@@ -10107,6 +10123,22 @@
       "title": "Tunnels HTTP auto-hébergés avec SSH et nginx",
       "description": "Un ami veut relire votre article de blog en cours de rédaction, mais sa prévisualisation ne tourne que sur . peuvent aider. Certains sont des services commerciaux, comme ou . D’autres peuvent être auto-hébergés, mais exigent un client dédié, comme ou . D’autres encore se contentent d’un simple…",
       "link": "https://vincent.bernat.ch/fr/blog/2026-http-over-ssh",
+      "pubDate": "2026-10-03T07:23:12.000Z",
+      "source": "Vincent Bernat",
+      "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",
+      "categories": [
+        "DevOps",
+        "Programmation",
+        "Cybersécurité"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "10b6ce55d52c",
+      "title": "Tunnels HTTP auto-hébergés avec SSH et nginx",
+      "description": "Un ami veut relire votre article de blog en cours de rédaction, mais sa prévisualisation ne tourne que sur . peuvent aider. Certains sont des services commerciaux, comme ou . D'autres peuvent être auto-hébergés, mais exigent un client dédié, comme ou . D'autres encore se contentent d'un simple…",
+      "link": "https://vincent.bernat.ch/fr/blog/2026-http-over-ssh#source=RSS",
       "pubDate": "2026-10-03T07:23:12.000Z",
       "source": "Vincent Bernat",
       "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",

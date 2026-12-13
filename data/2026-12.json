@@ -2,6 +2,134 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "4a6b048d4518",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "pubDate": "2026-12-13T17:05:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5c4642ceada7",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "pubDate": "2026-12-13T16:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2cc31cfc7885",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "description": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "pubDate": "2026-12-13T15:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "da23aa6131c6",
+      "title": "L'humanité a-t-elle les moyens de s'offrir l'IA ?",
+      "description": "En novembre 2025, je présentais, dans le cadre de la conférence School of Product d’OCTO, un talk intitulé L’humanité a-t-elle les moyens de s’offrir l’IA ?. Alors que le sujet devient de plus en plus discuté (est-ce la faute des canicules multiples du printemps et de l’été 2026 ? Non, soyons…",
+      "link": "https://standblog.org/blog/post/2026/12/13/L-humanite-a-t-elle-les-moyens-de-s-offrir-l-IA",
+      "pubDate": "2026-12-13T09:22:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": "https://standblog.org/dc-blog/public/2026/.Tristan_sur_sce_ne_a__la_SoPO_m.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "2c595b7aeb9d",
+      "title": "Software factory IA : une squad de bots Orca code une feature de A à Z",
+      "description": "Une issue GitHub en entrée, une release en sortie. Entre les deux, dix bots Claude orchestrés par Orca écrivent la spec, les tests et le code, se relisent et livrent, et s'arrêtent quand une décision revient à un humain. Présentation d'Agentic Squad, un kit open source, et mise en place pas à pas.",
+      "link": "https://yoandev.co/agentic-squad-software-factory-ia",
+      "pubDate": "2026-12-13T00:00:00.000Z",
+      "source": "Erwan Codes",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/agentic-squad-software-factory-ia.webp",
+      "type": "blog"
+    },
+    {
+      "id": "98d7f9046c5e",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "description": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "pubDate": "2026-12-12T22:10:44.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "448c1ad557ea",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "pubDate": "2026-12-12T20:50:56.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1e4261bd29f8",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "description": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "pubDate": "2026-12-12T20:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "d8100d9f3731",
       "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
       "description": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
@@ -334,6 +462,22 @@
         "IA"
       ],
       "image": "https://yoandev.co/img/equipes-dev-agents-ia-etude.webp",
+      "type": "blog"
+    },
+    {
+      "id": "0e9d1f35b84a",
+      "title": "☕️ Java à l'ère de l'IA 🤖 - partie 8 : agents (2/2)",
+      "description": "Choice. The problem is choice. ©Neo",
+      "link": "https://philippart-s.github.io/blog/2026-12-11-java-and-ai-part8/",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": null,
       "type": "blog"
     },
     {

@@ -4218,6 +4218,22 @@
       "type": "blog"
     },
     {
+      "id": "d14afbabfef7",
+      "title": "Des statistiques sans robots avec GoatCounter auto-hébergé sur NixOS",
+      "description": "En 2016, j'ai de ce blog pour ne pas me rendre complice de la plus grande machine à aspirer les données personnelles. À la place, j'analysais les journaux de mes serveurs avec . Depuis quelques années, les statistiques ne veulent plus rien dire, malgré mes tentatives pour filtrer les robots :…",
+      "link": "https://vincent.bernat.ch/fr/blog/2026-goatcounter#source=RSS",
+      "pubDate": "2026-09-20T19:44:50.000Z",
+      "source": "Vincent Bernat",
+      "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",
+      "categories": [
+        "DevOps",
+        "Programmation",
+        "Cybersécurité"
+      ],
+      "image": "https://media-bernat-ch.b-cdn.net/images/goatcounter@1x.a055a7216208d0.png",
+      "type": "blog"
+    },
+    {
       "id": "0ba623100484",
       "title": "Elon Musk’s latest Boring Company pitch involves a Hyperloop between Austin and San Antonio",
       "description": "Many of The Boring Company's announced project have not materialized.",
