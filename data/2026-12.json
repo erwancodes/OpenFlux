@@ -2,6 +2,341 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "025a559b3b58",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "description": "Skydive allows you to control your computer by speaking to OpenAI's models",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "pubDate": "2026-12-14T19:38:11.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9659f4d37309",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "description": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "pubDate": "2026-12-14T19:32:28.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3d39d1aba1ad",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "description": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "pubDate": "2026-12-14T19:20:57.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b9af50f60dfc",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "description": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "pubDate": "2026-12-14T19:13:47.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c77a72bc9319",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "description": "The partnership kicks off with fan videos about Avengers: Doomsday; select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "pubDate": "2026-12-14T18:17:53.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f847f3ecea2f",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "description": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive and other services.",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "pubDate": "2026-12-14T17:49:03.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b614dacc701a",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "description": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup Kara is proving…",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "pubDate": "2026-12-14T17:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "7ce666b206b0",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "description": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "pubDate": "2026-12-14T17:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f57ab831ab9f",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "description": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+      "link": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "pubDate": "2026-12-14T16:42:43.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0d6673b4b253",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "description": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+      "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "pubDate": "2026-12-14T16:38:52.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "222559277e16",
+      "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+      "description": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
+      "link": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+      "pubDate": "2026-12-14T16:21:38.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "77966abe82aa",
+      "title": "GPT-6.3 Astra : ce qui change avec le nouveau modèle phare d’OpenAI",
+      "description": "OpenAI déploie GPT-6.3 Astra dans ChatGPT et Codex. Le modèle perçoit désormais directement le son et le mouvement, et peut travailler seul pendant des heures sur une même demande.",
+      "link": "https://www.blogdumoderateur.com/gpt-6-3-astra-nouveau-modele-phare-openai/",
+      "pubDate": "2026-12-14T10:24:23.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/openai-gpt-6-3-astra-294x166.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "7d1b2345b0ab",
+      "title": "Top 20 des modèles d’IA les plus performants en décembre 2026",
+      "description": "Google garde le podium du classement Arena avec Gemini 4 Carbon. Anthropic place neuf modèles dans le top 20 et prend la tête de l'IA agentique avec Claude Fable 5.2.",
+      "link": "https://www.blogdumoderateur.com/top-20-modeles-ia-performants-decembre-2026/",
+      "pubDate": "2026-12-14T10:15:20.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/Arena-decembre-2026-294x155.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "3fd2d5ec76e0",
+      "title": "Réseau, transmission, IA : comment « Générations EFAP » prépare ses étudiants au marché de l’emploi",
+      "description": "Sylvie Chenivesse et Sarah Laurent, respectivement directrices de l'EFAP Lyon et de l'EFAP Paris, nous présentent cette nouvelle approche, qui aide les élèves pendant leur cursus et facilite leur insertion professionnelle dans les métiers de la communication.",
+      "link": "https://www.blogdumoderateur.com/reseau-transmission-ia-comment-generations-efap-prepare-etudiants-marche-emploi/",
+      "pubDate": "2026-12-14T08:17:39.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/generations-efap-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "2ccd3eadd21f",
+      "title": "5 formations pour devenir social media manager",
+      "description": "Une sélection de formations pour apprendre les techniques du social media management et maîtriser les réseaux sociaux à l'ère de l'IA.",
+      "link": "https://www.blogdumoderateur.com/selection-formation-social-media-manager-330/",
+      "pubDate": "2026-12-14T07:00:21.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/selection-formation-social-media-manager-330-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "274c29b99230",
+      "title": "Surveiller l’activité numérique de ses salariés : c’est légal ça ?",
+      "description": "Deux avocats détaillent ce qu'un employeur peut contrôler sur le poste de travail d'un salarié, et à quelles conditions.",
+      "link": "https://www.blogdumoderateur.com/surveiller-activite-numerique-salaries-legal-ou-pas/",
+      "pubDate": "2026-12-14T06:00:34.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/Serveiller-salaries-legal-294x158.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "e90990a26ba7",
+      "title": "Orchestrer des workflows d'agents IA avec AWF",
+      "description": "Il y a quelque temps, je souhaitais mettre en place un script qui me permette d’orchestrer un workflow d’agents. Ce dernier devait mélanger de la récupération et de l’export de données avec un ou plusieurs traitements agentiques. J’avais imaginé la création d’un fichier de configuration qui…",
+      "link": "https://www.jdecool.fr/blog/2026/12/14/orchestrer-des-workflows-d-agents-ia-avec-awf.html",
+      "pubDate": "2026-12-13T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "7d9bd49f7a32",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "pubDate": "2026-12-13T21:51:05.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5d47c46e1ad6",
+      "title": "The best apps to make new friends right now",
+      "description": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "pubDate": "2026-12-13T20:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "147ee710fd93",
+      "title": "Claude users’ biggest request is AI safety",
+      "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "pubDate": "2026-12-13T19:33:17.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b653e8db96ca",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "description": "A 60-person Washington, D.C., group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "pubDate": "2026-12-13T18:46:34.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "4a6b048d4518",
       "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
       "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
@@ -22,6 +357,22 @@
       "title": "There’s more to the AI viking slop that’s circulating the internet",
       "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
       "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "pubDate": "2026-12-13T16:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d6b51986fa2d",
+      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "pubDate": "2026-12-13T16:00:00.000Z",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/feed/",
