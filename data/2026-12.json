@@ -2,6 +2,480 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "210921403214",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "description": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "pubDate": "2026-12-15T23:48:41.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "806193fe1593",
+      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+      "description": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "pubDate": "2026-12-15T23:35:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1341f1110497",
+      "title": "L'usine à vulnérabilités, v2 : ACP, OpenCode Go, et la fin de la dépendance au fournisseur",
+      "description": "TL;DR Suite de l’usine à findings : le flux métier (planification, audit, admission, repro, contre-expertise, gate humain) n’a pas changé. Ce qui a changé, c’est toute la couche qui le fait tourner. Les workers ne sont plus des sessions Devin qu’un hook relance en boucle : un seul worker générique…",
+      "link": "https://blog.zwindler.fr/2026/12/15/usine-agentique-v2-acp/",
+      "pubDate": "2026-12-15T21:35:58.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/usine_findings_acp_v2.webp",
+      "type": "blog"
+    },
+    {
+      "id": "eecd25eb3c4a",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "description": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "pubDate": "2026-12-15T21:34:10.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "efb8d0597200",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "description": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "pubDate": "2026-12-15T20:49:47.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "520da783f1f0",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "description": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "pubDate": "2026-12-15T20:28:45.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e21ede455f0f",
+      "title": "AI agents are running into a busywork problem",
+      "description": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "pubDate": "2026-12-15T19:48:51.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "19fb4ceffd9e",
+      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "description": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+      "link": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+      "pubDate": "2026-12-15T18:55:14.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c52b30ef7e29",
+      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "description": "The fund will value Stripe at $159 billion.",
+      "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "pubDate": "2026-12-15T18:44:04.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4e5d57f2fd89",
+      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "description": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+      "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "pubDate": "2026-12-15T17:25:56.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "edb764b709cf",
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "description": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
+      "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "pubDate": "2026-12-15T16:50:53.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6f3066bb7191",
+      "title": "L’IA dans le commerce B2B, par où commencer ?",
+      "description": "Un agent IA peut-il trouver la bonne pièce détachée et passer commande au tarif négocié ? Markus Dränert, dirigeant d’Intershop, explique comment choisir un premier essai, mesurer le temps gagné et décider quelles étapes confier à l’agent. Vidéo en anglais avec sous-titres français et version audio…",
+      "link": "https://oliviersauvage.com/fr/ia-commerce-b2b-par-ou-commencer/",
+      "pubDate": "2026-12-15T16:16:53.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "7a5a303ecf88",
+      "title": "Pour TikTok, les marques devront créer des rendez-vous plutôt que du buzz en 2027",
+      "description": "Dans son rapport TikTok Next 2027, la plateforme détaille trois grandes forces et neuf signaux à suivre pour l'année à venir, du retour des séries à épisodes à la bonne utilisation de l’IA.",
+      "link": "https://www.blogdumoderateur.com/tiktok-marques-creer-rendez-vous-buzz-2027/",
+      "pubDate": "2026-12-15T16:15:01.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/tendances-2027-tiktok-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "6b33622465ae",
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "description": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "pubDate": "2026-12-15T16:07:47.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6043eb3673f2",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "description": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "pubDate": "2026-12-15T15:11:14.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "129b3f30da2c",
+      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+      "description": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
+      "link": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+      "pubDate": "2026-12-15T15:02:42.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "36e8742778d8",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "description": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "pubDate": "2026-12-15T14:28:43.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8e3524aa5ac5",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "description": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "pubDate": "2026-12-15T14:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e719e468787f",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "description": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "pubDate": "2026-12-15T12:41:58.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b9a90148188f",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "description": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "pubDate": "2026-12-15T12:24:20.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "49ed5ffadecc",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "description": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "pubDate": "2026-12-15T12:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d60f22138003",
+      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "description": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+      "link": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+      "pubDate": "2026-12-15T11:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "42b58f0e92f1",
+      "title": "OpenAI lance Skydive, un mode de ChatGPT qui pilote le Mac en temps réel",
+      "description": "OpenAI déploie Skydive dans l'app ChatGPT pour Mac. Ce mode pilote l'ordinateur à la voix ou au texte, plus de 10 fois plus vite que l'ancien système, selon la firme.",
+      "link": "https://www.blogdumoderateur.com/openai-lance-skydive/",
+      "pubDate": "2026-12-15T10:09:20.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/skydive-chatgpt-entry-point-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "99008f9f15b9",
+      "title": "Swello lance une boîte de réception pour gérer les commentaires Instagram et Facebook",
+      "description": "La solution de gestion des réseaux sociaux vient d'ajouter une boîte de réception qui regroupe les commentaires Instagram et Facebook par publication, avec un suivi des messages déjà traités.",
+      "link": "https://www.blogdumoderateur.com/swello-lance-boite-reception-gerer-commentaires-instagram-facebook/",
+      "pubDate": "2026-12-15T10:01:20.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/11/boite-de-reception-swello-294x147.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "c24a3afad7ec",
+      "title": "Claude permet de créer des widgets personnalisés sur iOS et Android",
+      "description": "Disponible en bêta sur iOS et Android, la fonctionnalité permet de générer des mini-applications qui s'affichent sur l'écran d'accueil du smartphone.",
+      "link": "https://www.blogdumoderateur.com/claude-permet-creer-widgets-personnalises-ios-android/",
+      "pubDate": "2026-12-15T09:59:57.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/claude-widgets-personnalises-294x165.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "4d7f5680c211",
+      "title": "Trends, désinformation, IA : les méthodes de la gendarmerie nationale pour communiquer sur les réseaux sociaux",
+      "description": "Invité du podcast Follow Back, produit par Swello en partenariat avec BDM, Yann Despres détaille comment la gendarmerie nationale produit ses contenus sociaux en interne et répond aux fake news.",
+      "link": "https://www.blogdumoderateur.com/trends-desinformation-ia-methodes-gendarmerie-nationale-communiquer-reseaux-sociaux/",
+      "pubDate": "2026-12-15T07:50:11.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/10/Yann_Despres_Gendarmerie_Podcast_Swello-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "f2b098c0e572",
+      "title": "En B2B, et si vous écriviez un livre blanc pour un seul client ?",
+      "description": "Les livres blancs B2B doivent évoluer. Face à l’IA et à la lassitude des lecteurs, pourquoi continuer à réclamer des adresses e-mail en échange de contenus génériques ? Je propose de les personnaliser selon les besoins précis des clients, en mobilisant les équipes commerciales pour réinventer…",
+      "link": "https://oliviersauvage.com/fr/livre-blanc-b2b-personnalise/",
+      "pubDate": "2026-12-15T06:58:31.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b22d4cb26a6d",
+      "title": "10 livres blancs pour bien préparer 2027 : IA, GEO, influence, data…",
+      "description": "Publicité dans ChatGPT, visibilité dans les réponses de Google, ambassadorat ou attentes des recruteurs… Voici une sélection de ressources gratuites à destination des marketeurs et des communicants, pour nourrir vos prochaines stratégies digitales.",
+      "link": "https://www.blogdumoderateur.com/livres-blancs-bien-preparer-2027/",
+      "pubDate": "2026-12-15T06:00:16.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/livres-blancs-bien-preparer-2027-294x159.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "9435a11eec75",
+      "title": "Usinage de rotors longs : quand automatiser le chargement et le chanfreinage ?",
+      "description": "Liebherr annonce que sa machine de taillage LC 500 peut usiner des rotors jusqu’à environ 900 mm de long avec chargement automatisé. Le constructeur propose deux configurations, avec un chargeur circulaire intégré ou un transfert vers un robot externe. Il permet aussi de chanfreiner la pièce…",
+      "link": "https://www.robot-magazine.fr/usinage-de-rotors-longs-quand-automatiser-le-chargement-et-le-chanfreinage/?utm_source=rss&utm_medium=rss&utm_campaign=usinage-de-rotors-longs-quand-automatiser-le-chargement-et-le-chanfreinage",
+      "pubDate": "2026-12-15T03:16:56.000Z",
+      "source": "Robot Magazine",
+      "sourceUrl": "https://www.robot-magazine.fr/feed/",
+      "categories": [
+        "Robotique"
+      ],
+      "image": "https://www.robot-magazine.fr/wp-content/uploads/2026/12/VZT_-image-article-redactionnel-Dec-2026_Rotor-machining_02.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "bc03beb9cef9",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "description": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "pubDate": "2026-12-15T01:06:42.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "025a559b3b58",
       "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
       "description": "Skydive allows you to control your computer by speaking to OpenAI's models",
