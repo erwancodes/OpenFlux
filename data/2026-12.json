@@ -2,6 +2,197 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "315a463ff40b",
+      "title": "Nostalgie numérique",
+      "description": "C’est comme s’il y avait une prise de conscience collective, qui se matérialisait peu à peu, par différentes touches, aussi bien en Europe qu’aux USA. J’ai compilé quelques liens : Internet Friends, une BD par XKCD bourrée de nostalgie sur les temps anciens du Web, le déferlement de l’IA et…",
+      "link": "https://standblog.org/blog/post/2026/12/21/Nostalgie-numerique",
+      "pubDate": "2026-12-21T09:30:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8a210074b546",
+      "title": "ChatGPT peut écouter, voir et répondre en même temps avec GPT-Live-1.2",
+      "description": "Avec GPT-Live-1.2, le mode vocal de ChatGPT passe à la vidéo en direct pour vous assister en temps réel.",
+      "link": "https://www.blogdumoderateur.com/chatgpt-peut-ecouter-voir-repondre-meme-temps-gpt-live-1-2/",
+      "pubDate": "2026-12-21T09:28:50.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/chatgpt-modele-live-1-2-294x165.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "09db4430de57",
+      "title": "Claude peut désormais activer la dictée vocale dans n’importe quelle application",
+      "description": "Grâce à la fonctionnalité Quick Write, déployée en bêta dans l’application desktop, Claude peut retranscrire du texte dicté à l'oral et le corriger lui-même dans de nombreuses applications.",
+      "link": "https://www.blogdumoderateur.com/claude-dictee-vocale/",
+      "pubDate": "2026-12-21T09:28:10.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/quick-write-claude-utilisation-294x166.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "414409c1ae27",
+      "title": "4 formations pour apprendre à utiliser Google Analytics",
+      "description": "Notre sélection de formations de la semaine est destinée aux professionnels souhaitant apprendre à maîtriser l'outil d'analyse d'audience de Google, du paramétrage du tracking à l'exploitation des données de trafic et de conversion.",
+      "link": "https://www.blogdumoderateur.com/selection-formation-google-anaytics-331/",
+      "pubDate": "2026-12-21T07:00:45.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/selection-formation-google-anaytics-331-294x191.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "4345136bda77",
+      "title": "BeReal et les créateurs : la stratégie du réseau français face à Instagram et TikTok",
+      "description": "Les marques investissent de plus en plus sur BeReal. Marion Bayet nous explique comment s'y faire une place, sans algorithme ni viralité.",
+      "link": "https://www.blogdumoderateur.com/bereal-createurs-strategie-reseau-francais/",
+      "pubDate": "2026-12-21T06:00:43.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/marion-bayet-bereal-interview-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "1502e7ab6d69",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "pubDate": "2026-12-21T01:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3c8ab643b440",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "description": "\"If it replaces human creativity, then there's a problem.\"",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "pubDate": "2026-12-20T21:48:42.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4792c1bb8f4a",
+      "title": "US Senate passes new chip export controls",
+      "description": "The House could take up the bill on Monday.",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "pubDate": "2026-12-20T21:05:06.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5be485cc004f",
+      "title": "The underrated pleasures of an internet radio",
+      "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "pubDate": "2026-12-20T18:34:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3856b089fcb2",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "pubDate": "2026-12-20T17:26:34.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e8ac5fbf5a7f",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "pubDate": "2026-12-20T17:05:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e31198c1f048",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "pubDate": "2026-12-20T16:10:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "65fe5a468b57",
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
       "description": "NYC passed a separate ban on December 12.",
