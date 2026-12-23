@@ -2,6 +2,182 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "f0b61e466b71",
+      "title": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
+      "description": "Cultiver son esprit critique, pratiquer sans attendre, assurer une veille régulière… Céline Gaude, présidente de Media Institute, nous partage ses conseils pour faire évoluer ses compétences dans un secteur bousculé par l'IA.",
+      "link": "https://www.blogdumoderateur.com/comment-rester-a-niveau-metiers-digital-evoluent-sans-cesse/",
+      "pubDate": "2026-12-23T06:00:52.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/celine-gaude-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "d65a5b447cc5",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "pubDate": "2026-12-22T21:13:30.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5ba9d45ee519",
+      "title": "AI agents are asking questions about their consciousness",
+      "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "pubDate": "2026-12-22T20:43:51.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6e7783f34ffa",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "description": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "pubDate": "2026-12-22T20:30:12.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2d4228406d3d",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "description": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+      "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "pubDate": "2026-12-22T17:21:13.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4f28525cabac",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "pubDate": "2026-12-22T16:41:50.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8b85a7d8c2ae",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "description": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "pubDate": "2026-12-22T16:36:21.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "83f1cdf14155",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "pubDate": "2026-12-22T15:45:15.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9b477168eadd",
+      "title": "Are we in the middle of the next crypto war?",
+      "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "pubDate": "2026-12-22T15:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b2a347bcad3a",
+      "title": "Faut-il éviter d’ajouter des liens dans ses publications LinkedIn ?",
+      "description": "Une étude de Buffer portant sur plus de 3 millions de publications éclaire un débat qui anime la communauté du réseau social depuis plusieurs années.",
+      "link": "https://www.blogdumoderateur.com/faut-il-eviter-ajouter-liens-publications-linkedin/",
+      "pubDate": "2026-12-22T14:19:34.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/etude-liens-linkedin-buffer-294x154.png",
+      "type": "blog"
+    },
+    {
+      "id": "fd11a2c64158",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "pubDate": "2026-12-22T13:33:18.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "cd083e2c55ec",
       "title": "Anthropic lance Claude Sonnet 5.6 et Claude Opus 5.6 : ce qui change",
       "description": "Anthropic lance deux nouvelles versions de ses modèles, sans changer leurs tarifs. Elles s'accompagnent de garde-fous qui limitent certaines recherches en IA.",
@@ -64,6 +240,21 @@
         "Web"
       ],
       "image": "https://f.hellowork.com/blogdumoderateur/2025/04/arc-navigateur-histoire-294x147.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "c18e97cb5182",
+      "title": "Recréer un \"system one model\" avec un LLM",
+      "description": "J’ai récemment parlé de Laya AI, un modèle open source de prise de décision, un system one model alternatif à Jev. Pour éviter de jongler avec divers services d’IA, je me suis demandé dans quelle mesure il était possible de reproduire le fonctionnement de ces modèles avec un LLM classique, type…",
+      "link": "https://www.jdecool.fr/blog/2026/12/22/recreer-un-system-one-model-avec-un-llm.html",
+      "pubDate": "2026-12-21T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
