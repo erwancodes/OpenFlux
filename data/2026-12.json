@@ -2,6 +2,162 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "a7c788fea5ca",
+      "title": "Le cimetière tech 2026 : 10 services qui nous ont quittés cette année",
+      "description": "Le logiciel des flyers faits maison, un navigateur IA mort avant son premier anniversaire, un forum d'entraide vieux de 28 ans… En 2026, la tech a enterré ses pionniers comme ses nouveau-nés. Visite du cimetière, épitaphes officielles à l'appui.",
+      "link": "https://www.blogdumoderateur.com/cimetiere-tech-2026/",
+      "pubDate": "2026-12-24T06:00:51.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/Cimetiere-tech-2026-294x165.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "e9de73f7f78d",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "pubDate": "2026-12-23T22:19:38.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b7ce40b51f2c",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "pubDate": "2026-12-23T19:27:01.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0b064ee74d93",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "pubDate": "2026-12-23T18:51:10.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1cc0345fc45a",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "pubDate": "2026-12-23T18:12:10.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5561b3b27cd6",
+      "title": "De l’idée d’un message de Noël à la création d’un jeu interactif",
+      "description": "Je voulais simplement souhaiter un joyeux Noël à mes contacts. Et puis, je me suis dit que ce serait plus amusant de leur faire tirer sur des boules de Noël… Voici comment, avec ChatGPT, j’ai piloté le projet à la voix, de la première maquette du jeu à sa promotion. The post De l’idée d’un message…",
+      "link": "https://oliviersauvage.com/fr/jeu-interactif-noel-ia/",
+      "pubDate": "2026-12-23T18:10:25.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/plugins/b2biz-noel-prod/invitation/bob.webp",
+      "type": "blog"
+    },
+    {
+      "id": "97f29dd5695c",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "pubDate": "2026-12-23T16:43:29.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "be0fc0f8f074",
+      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "description": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "pubDate": "2026-12-23T14:24:32.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1ae68c4d0d4d",
+      "title": "Galinette : le harnais de mon usine à vulnérabilités passe en open source",
+      "description": "TL;DR Chose promise, chose due : comme annoncé à la fin de l’article précédent, je passe en open source le code de mon harnais galinette (github.com/zwindler/galinette). Galinette, c’est donc un harnais minimal et runtime-agnostique pour LLM (testé avec opencode, Vibe de Mistral et devin) pour…",
+      "link": "https://blog.zwindler.fr/2026/12/23/galinette-harnais-usine-vulnerabilites/",
+      "pubDate": "2026-12-23T11:00:00.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/galinette-logo.avif",
+      "type": "blog"
+    },
+    {
+      "id": "b36177322463",
+      "title": "Physical AI Expo Global 2027 : Robot Magazine devient partenaire média du salon",
+      "description": "De l’expérimentation au déploiement industriel : pourquoi 2027 pourrait marquer un tournant pour la robotique intelligente et l’automatisation. Robot Magazine est heureux d’annoncer son partenariat média avec Physical AI Expo Global 2027, qui se tiendra les 3 et 4 février 2027 à Olympia London, au…",
+      "link": "https://www.robot-magazine.fr/physical-ai-expo-global-2027-robot-magazine-devient-partenaire-media-du-salon/?utm_source=rss&utm_medium=rss&utm_campaign=physical-ai-expo-global-2027-robot-magazine-devient-partenaire-media-du-salon",
+      "pubDate": "2026-12-23T06:14:29.000Z",
+      "source": "Robot Magazine",
+      "sourceUrl": "https://www.robot-magazine.fr/feed/",
+      "categories": [
+        "Robotique"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "f0b61e466b71",
       "title": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
       "description": "Cultiver son esprit critique, pratiquer sans attendre, assurer une veille régulière… Céline Gaude, présidente de Media Institute, nous partage ses conseils pour faire évoluer ses compétences dans un secteur bousculé par l'IA.",
@@ -15,6 +171,21 @@
         "Web"
       ],
       "image": "https://f.hellowork.com/blogdumoderateur/2026/12/celine-gaude-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "8604befa2044",
+      "title": "Un script Bash pour transformer un LLM en \"system one model\"",
+      "description": "Dans mon dernier billet, j’ai reproduit le fonctionnement d’un system one model avec Claude Code et Codex. Mais tout restait manuel. Pour me faciliter la vie, je me suis attaqué à la mise en place d’un script générique qui prend une requête au format Jev et qui me retourne une réponse formatée…",
+      "link": "https://www.jdecool.fr/blog/2026/12/23/un-script-bash-pour-transformer-un-llm-en-system-one-model.html",
+      "pubDate": "2026-12-22T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
