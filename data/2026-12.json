@@ -2,6 +2,55 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "64893b38136b",
+      "title": "A look back at the European unicorns of 2026",
+      "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "pubDate": "2026-12-25T23:45:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "fb66b7d2b18a",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "pubDate": "2026-12-25T23:25:29.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "56e520e2d47d",
+      "title": "Ma veille de fin d'année 2026 (1/2) : quand écrire du code ne coûte plus rien",
+      "description": "Je me rappelle du film WarGames sorti en 1983 qui montre à l’écran l’intrusion d’un jeune pirate informatique dans un supercalculateur militaire qui simule des guerres nucléaires. Pensant jouer à un jeu vidéo, le pirate a failli déclencher une troisième guerre mondiale nucléaire. À cette époque,…",
+      "link": "https://david.drugeon-hamon.bzh/blog/2026/12/veille-fin-annee/",
+      "pubDate": "2026-12-25T00:00:00.000Z",
+      "source": "David Drugeon-Hamon",
+      "sourceUrl": "https://david.drugeon-hamon.bzh/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "7e12c791861c",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
