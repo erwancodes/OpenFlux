@@ -2,6 +2,182 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "29b1f8eea1a6",
+      "title": "8 événements à ne pas manquer en janvier 2027",
+      "description": "Retrouvez dans cette sélection : des webinars sur le marketing local, la formation au marketing digital et la personnalisation de l'expérience client, mais aussi l'événement zero to one à Nantes, ou encore le CES, les Foli'days et le Data & IA Camp à Lyon.",
+      "link": "https://www.blogdumoderateur.com/evenements-digital-janvier-2027/",
+      "pubDate": "2026-12-30T07:00:27.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/evenements-digital-janvier-2027-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "9baa902725eb",
+      "title": "Ciblage, créateurs, KPI : comment faire évoluer sa stratégie de publicité vidéo, selon Dailymotion Business",
+      "description": "Chief Marketing Officer de Dailymotion Business, Hamza Kourimate explique à BDM comment les habitudes de visionnage aident les marques à choisir leurs audiences et à construire leur plan média, avec les exemples de Honda et de Carrefour.",
+      "link": "https://www.blogdumoderateur.com/ciblage-createurs-kpi-strategie-publicite-video-dailymotion-business/",
+      "pubDate": "2026-12-30T06:00:31.000Z",
+      "source": "Blog du Modérateur",
+      "sourceUrl": "https://www.blogdumoderateur.com/feed/",
+      "categories": [
+        "Vibe Coding",
+        "IA",
+        "Web"
+      ],
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/Hamza_Kourimate_Dailymotion_Business-294x154.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "6786eb116754",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "pubDate": "2026-12-30T00:02:26.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2db4cf3b9fa8",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "pubDate": "2026-12-29T23:23:56.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "aedbdae572fd",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "pubDate": "2026-12-29T20:15:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "eda3f939bf9f",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "description": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "pubDate": "2026-12-29T19:44:30.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "69d3ac50a280",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "description": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "pubDate": "2026-12-29T16:17:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "21022bb6a336",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "pubDate": "2026-12-29T16:05:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "7fe297aeb780",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "pubDate": "2026-12-29T16:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9029bbdd3760",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "pubDate": "2026-12-29T15:45:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "64a5817d4bf0",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "description": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+      "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "pubDate": "2026-12-29T15:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "ce64bdea1cea",
       "title": "Acheter des abonnés pour un compte professionnel : c’est légal ça ?",
       "description": "Une entreprise peut acheter des abonnés, des likes ou des vues pour afficher une communauté plus large. Deux avocats examinent le cadre juridique de cette pratique.",
@@ -15,6 +191,22 @@
         "Web"
       ],
       "image": "https://f.hellowork.com/blogdumoderateur/2026/12/legal-abonnes-acheter-294x184.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "90aec620be61",
+      "title": "Créer un Lexicon sur AT Proto",
+      "description": "Dans cette série d’articles, je vais tenter de documenter le développement d’une petite application sur AT Proto : vinylsky.app. J’avais envie de me redévelopper un outil pour ma collection de vinyles, ainsi que ma “Want List” ou “Wish List”. Et tant qu’à faire, autant utiliser mon repository AT…",
+      "link": "https://codeka.io/2026/12/29/publish-lexicon/",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "source": "Codeka (Julien Wittouck)",
+      "sourceUrl": "https://codeka.io/index.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "Cloud"
+      ],
+      "image": "https://codeka.io/2026/12/29/publish-lexicon/cover_hu_dacbbe04067a8099.png",
       "type": "blog"
     },
     {
