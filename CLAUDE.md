@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-OpenFlux is a French-language RSS feed aggregator built with **Astro 5** and deployed on **Vercel**. It aggregates ~40 tech RSS feeds (blogs + podcasts) into a static site with client-side search and filtering. Site: `https://flux.erwancodes.me`.
+OpenFlux is a French-language RSS feed aggregator built with **Astro 5** and deployed on **Vercel**. It aggregates ~40 tech RSS feeds (blogs + podcasts) into a static site with client-side search and filtering. Site: `https://openflux.erwanx.com`.
 
 ## Commands
 

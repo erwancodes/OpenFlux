@@ -7,7 +7,7 @@
     "type": "git",
     "url": "https://github.com/erwancodes/OpenFlux.git"
   },
-  "author": "Erwan Codes (https://erwancodes.me)",
+  "author": "Erwan Codes (https://portfolio.erwanx.com)",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
