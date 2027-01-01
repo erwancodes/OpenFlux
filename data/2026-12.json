@@ -2,6 +2,86 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "3e567ddae446",
+      "title": "AI is coming up with math that even experts find strange",
+      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "pubDate": "2026-12-31T19:27:58.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6d27551caca9",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "pubDate": "2026-12-31T18:30:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ca50944221eb",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "description": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "pubDate": "2026-12-31T18:13:23.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "789ba53d43d9",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "description": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "pubDate": "2026-12-31T16:10:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0574c65b252d",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "description": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "pubDate": "2026-12-31T16:00:00.000Z",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/feed/",
+      "categories": [
+        "IA",
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "0222eeae5120",
       "title": "Avez-vous bien suivi l’actualité digitale du mois de décembre 2026 ?",
       "description": "Meta lance un agent IA en France, Google restreint l'accès à ses résultats de recherche, Instagram durcit ses règles sur l'IA… Avez-vous gardé un œil sur l'actualité digitale avant les fêtes ?",
@@ -16,6 +96,38 @@
       ],
       "image": "https://f.hellowork.com/blogdumoderateur/2026/12/quiz-actu-decembre-2026-294x154.jpg",
       "type": "blog"
+    },
+    {
+      "id": "588fbf2de116",
+      "title": "Et si on parlait domotique, console de salon, alarmes DIY et serveurs de fichiers ?",
+      "description": "Et si on parlait domotique, console de salon, alarmes DIY et serveurs de fichiers ? Et si je vous montrais comment j'ai mis en place, ou plutôt comment je vais mettre en place, mon propre serveur de streaming pour écouter ma musique ou regarder mes films sans devoir m'abonner à 10 services…",
+      "link": "https://eventuallycoding.com/p/et-si-on-parlait-domotique-console-de-salon-alarmes-diy-et-serveurs-de-fichiers",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "source": "EventuallyCoding",
+      "sourceUrl": "https://eventuallycoding.com/rss.xml",
+      "categories": [
+        "Programmation",
+        "IA"
+      ],
+      "image": "https://writizzy.b-cdn.net/blogs/3d2c312a-df80-4b93-b164-0dfd3902f0f8/1798722283856-73cl1dv.png?width=400",
+      "type": "blog"
+    },
+    {
+      "id": "21746645d290",
+      "title": "Rétrospective 2026 : l’année qui a ébranlé le dev",
+      "description": "Cette rétrospective 2026 revient sur une année qui n’a épargné personne : Tailwind licencie, SpaceX rachète Cursor, Cloudflare collectionne les pépites du web et npm passe sous les attaques. Entre SaaSpocalypse et agents IA, retour mois par mois sur douze mois qui ont redessiné les outils, les…",
+      "link": "https://double-slash.dev/podcasts/retro-2026/",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "source": "Double Slash",
+      "sourceUrl": "https://double-slash.dev/podcast-rss-feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://res.cloudinary.com/doubleslash/image/upload/v1798700306/episode/ART_149_a96trf.png",
+      "type": "podcast",
+      "audioUrl": "https://cdn.double-slash.dev/episodes/DS_149_retro26.mp3",
+      "duration": "5800"
     },
     {
       "id": "d67d72da1e03",
